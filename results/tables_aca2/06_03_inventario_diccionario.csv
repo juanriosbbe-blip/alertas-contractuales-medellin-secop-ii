@@ -1,0 +1,13 @@
+﻿hoja,registros,columnas,campos_documentados
+01_Resumen,25,2,concepto | descripcion
+02_Diccionario,248,33,archivo | tabla | unidad_analisis | orden_variable | variable | tipo_dato_csv | tipo_powerbi_propuesto | rol_variable | registros_totales | registros_nulos | registros_vacios | registros_completos | valores_unicos | completitud_pct | tipo_powerbi_recomendado | unidad_medida | tipo_compatible_con_datos | descripcion_conceptual | origen_informacion | naturaleza_variable | estado_documentacion_conceptual | formula_matematica_verificada | estado_validacion_matematica | validacion_matematica | precision_decimal_confirmada | registros_validados_formula | granularidad_tabla | agregacion_recomendada | restriccion_agregacion | nulos_observados | porcentaje_nulos_observados | naturaleza_nulo | tratamiento_nulo_recomendado
+03_Inventario_tablas,15,7,archivo | registros | variables | granularidad | celdas_totales | celdas_nulas | tamano_KB
+04_Formulas,28,13,tabla | indicador | formula | registros_verificados | registros_no_comparables | coincidencias | diferencias | diferencia_maxima | formula_verificada | estado_verificacion | formula_final | verificacion_final | decimales_confirmados
+05_Agregaciones,248,5,archivo | variable | granularidad_tabla | agregacion_recomendada | restriccion_agregacion
+06_Control_nulos,248,8,archivo | variable | registros_observados | registros_no_nulos | nulos_observados | porcentaje_nulos_observados | naturaleza_nulo | tratamiento_nulo_recomendado
+07_Resumen_nulos,15,6,archivo | variables | variables_con_nulos | celdas_totales | celdas_nulas | porcentaje_celdas_nulas
+08_Validacion_nulos,6,7,tabla | variable | nulos_esperados | nulos_observados | inconsistencias | coincidencia_exacta | regla_validada
+09_Evidencias_nulos,3,5,componente | registros_evaluados | controles_exitosos | excepciones | resultado
+10_Nulos_IF,390,9,componente | modelo | variable | registros_fuente | registros_exportados | variable_aplicable | nulos_esperados | nulos_observados | coincidencia
+11_Pendientes,3,8,archivo | variable | registros_observados | registros_no_nulos | nulos_observados | porcentaje_nulos_observados | naturaleza_nulo | tratamiento_nulo_recomendado
+12_Control_transversal,1,10,tabla | indicador | formula_final | estado_verificacion | verificacion_final | decimales_confirmados | registros_verificados | _tabla | _variable | existe_en_diccionario

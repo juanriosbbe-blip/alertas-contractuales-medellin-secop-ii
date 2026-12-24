@@ -1,0 +1,6 @@
+﻿aspecto,limitacion,tratamiento
+Extracción histórica,No se dispone de los archivos brutos originales de procesos y contratos en el respaldo utilizado.,Se conservaron las salidas históricas del notebook y se verificó la base integrada.
+Integración histórica,No se reconstruyó independientemente la unión desde los archivos brutos históricos.,Se verificaron los resultados de integración conservados en el respaldo.
+Clasificación contractual,La selección de 80 contratos de tipo Otro se recuperó de la base de concentración histórica.,Se verificó la coincidencia de identificadores y categorías contractuales.
+Identificación de proveedores,Un contrato conserva identificación pendiente.,Se asignó una clave provisional sin afirmar la identidad real del proveedor.
+Calidad de la fuente,Los datos corresponden a registros publicados en SECOP II.,Las validaciones no certifican la veracidad material de todos los datos reportados.

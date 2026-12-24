@@ -1,0 +1,11 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos en base general,2837,2837,Conforme
+Exclusiones primera etapa,93,93,Conforme
+Contratos en base depurada,2744,2744,Conforme
+Registros que requieren revisión,11,11,Conforme
+Exclusiones segunda etapa,10,10,Conforme
+Contratos en base monetaria,2734,2734,Conforme
+Total de exclusiones,103,103,Conforme
+Identificadores únicos excluidos,103,103,Conforme
+Identificación pendiente conservada,1,1,Conforme
+Contratos monetarios únicos,2734,2734,Conforme

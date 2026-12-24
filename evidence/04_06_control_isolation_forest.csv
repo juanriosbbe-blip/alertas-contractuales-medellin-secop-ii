@@ -1,0 +1,23 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos del modelo histórico,2528,2528,Conforme
+Alertas históricas de referencia,127,127,Conforme
+Contratos de entrenamiento temporal,1108,1108,Conforme
+Contratos de validación temporal,597,597,Conforme
+Contratos reservados para prueba,823,823,Conforme
+Contratos de prueba evaluados por modelo temporal,0,0,Conforme
+Árboles del modelo histórico,200,200,Conforme
+Árboles del modelo temporal,200,200,Conforme
+Identificadores históricos duplicados,0,0,Conforme
+Identificadores temporales duplicados,0,0,Conforme
+Puntajes históricos no finitos,0,0,Conforme
+Puntajes temporales no finitos,0,0,Conforme
+Diferencias de clasificación por umbral histórico,0,0,Conforme
+Diferencias de clasificación por umbral temporal,0,0,Conforme
+Modificaciones del modelo durante evaluación,0,0,Conforme
+Diferencias respecto al preprocesamiento 4.5,0,0,Conforme
+Contratos comparados entre modelos,1705,1705,Conforme
+Predicciones faltantes en comparación,0,0,Conforme
+Identificadores originales coincidentes,2528,2528,Conforme
+Diferencias de predicción original,0,0,Conforme
+Alertas originales coincidentes,127,127,Conforme
+Diferencias de puntaje superiores a tolerancia,0,0,Conforme

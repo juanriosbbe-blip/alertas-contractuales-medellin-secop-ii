@@ -1,0 +1,10 @@
+﻿indicador,resultado
+Contratos evaluados,823.0
+Alertas modelo histórico,42.0
+Alertas modelo temporal,65.0
+Alertas coincidentes,34.0
+Solo modelo histórico,8.0
+Solo modelo temporal,31.0
+Sin alerta en ambos modelos,750.0
+Índice de Jaccard,0.4657534246575342
+Acuerdo global (%),95.26123936816525

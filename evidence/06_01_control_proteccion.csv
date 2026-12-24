@@ -1,0 +1,15 @@
+﻿control,cumple,resultado
+Conservación del número de contratos,True,Conforme
+Identificadores contractuales únicos,True,Conforme
+Conservación de identificadores contractuales,True,Conforme
+Identificadores de proveedor sin nulos,True,Conforme
+Conservación de proveedores analíticos,True,Conforme
+Ausencia de colisiones SHA-256 observadas,True,Conforme
+Ausencia de colisiones en códigos visuales,True,Conforme
+Formato SHA-256 válido,True,Conforme
+Longitud de códigos visuales válida,True,Conforme
+Correspondencia con identificadores del bloque 3,True,Conforme
+Conservación del valor contractual,True,Conforme
+Clave original excluida de la base de visualización,True,Conforme
+Selección exclusiva de variables autorizadas,True,Conforme
+Ausencia de valores nulos en la base seleccionada,True,Conforme

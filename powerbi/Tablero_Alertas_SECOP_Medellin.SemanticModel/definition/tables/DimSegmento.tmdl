@@ -1,0 +1,93 @@
+/// Segmentos año x modalidad x categoría (50).
+table DimSegmento
+	lineageTag: 9c840340-67e7-5023-af68-607ea782dadb
+
+	column id_segmento
+		dataType: string
+		lineageTag: b0837c8e-ea4c-50ec-90cd-a4787800158a
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 56756048-a802-5a66-ae05-20327f69922b
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: 9e50b000-def9-523c-bb3a-8bf5057f4ef3
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column categoria
+		dataType: string
+		lineageTag: dc4cbf51-3d3c-5020-9828-9853025b4a9e
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = User
+
+	column tiene_cobertura_monetaria
+		dataType: boolean
+		lineageTag: bb226249-cfae-56d0-a342-66337bdc1a8a
+		summarizeBy: none
+		sourceColumn: tiene_cobertura_monetaria
+
+		annotation SummarizationSetBy = User
+
+	column elegible_comparacion_concentracion
+		dataType: boolean
+		lineageTag: e20cfa29-ed1f-54f7-96ae-92c2cdb70301
+		summarizeBy: none
+		sourceColumn: elegible_comparacion_concentracion
+
+		annotation SummarizationSetBy = User
+
+	column tiene_alerta_concentracion_original
+		dataType: boolean
+		lineageTag: 9a77f643-e5f6-5ca8-bece-fa3a599e43f5
+		summarizeBy: none
+		sourceColumn: tiene_alerta_concentracion_original
+
+		annotation SummarizationSetBy = User
+
+	column tiene_alerta_recurrencia
+		dataType: boolean
+		lineageTag: 3d280a47-66d0-59b6-86bc-586b2b45d9be
+		summarizeBy: none
+		sourceColumn: tiene_alerta_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	partition DimSegmento = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_segmento.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_segmento", type text},
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"categoria", type text},
+						{"tiene_cobertura_monetaria", type logical},
+						{"elegible_comparacion_concentracion", type logical},
+						{"tiene_alerta_concentracion_original", type logical},
+						{"tiene_alerta_recurrencia", type logical}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,153 @@
+/// Tabla de medidas del tablero (20 medidas del manual v3).
+table Medidas
+	lineageTag: 577680cf-177a-5f32-aa56-f12ff0b3bfcb
+
+	/// Contratos únicos de la base depurada. Control: 2.744.
+	measure 'Contratos depurados' = DISTINCTCOUNT(Contratos[id_contrato])
+		formatString: #,0
+		displayFolder: 1 Caracterización
+		lineageTag: f2f2b129-77ee-5039-80bf-e8f2ed997246
+
+	/// Contratos aptos para análisis monetario. Control: 2.734.
+	measure 'Contratos monetarios' = CALCULATE([Contratos depurados], Contratos[apto_monetario_57] = TRUE())
+		formatString: #,0
+		displayFolder: 1 Caracterización
+		lineageTag: b2712687-55f9-515f-b44c-2638f27b7dfd
+
+	/// Valor de los contratos aptos para análisis monetario, en pesos; las tarjetas y gráficos lo muestran en billones (10^12). Control: 4,18 billones.
+	measure 'Valor monetario COP' = CALCULATE(SUM(Contratos[valor_del_contrato]), Contratos[apto_monetario_57] = TRUE())
+		formatString: \$#,0
+		displayFolder: 1 Caracterización
+		lineageTag: ead33d73-b7b5-5099-bab2-6e5ec8fd56c9
+
+	/// Proveedores distintos con contratos monetarios. Control: 1.371.
+	measure 'Proveedores monetarios' = CALCULATE(DISTINCTCOUNT(Contratos[id_proveedor]), Contratos[apto_monetario_57] = TRUE())
+		formatString: #,0
+		displayFolder: 1 Caracterización
+		lineageTag: 07ed3ae7-052a-5d24-a60a-8ce4ac3d4250
+
+	/// Participación del valor monetario por modalidad sobre las modalidades seleccionadas.
+	measure 'Participacion modalidad' = DIVIDE([Valor monetario COP], CALCULATE([Valor monetario COP], ALLSELECTED(DimSegmento[modalidad])))
+		formatString: 0.00 %
+		displayFolder: 1 Caracterización
+		lineageTag: 67e55999-f03e-5e07-997d-19b493f6097a
+
+	/// Contratos de contratación directa evaluados por Isolation Forest y recurrencia. Control: 2.528.
+	measure 'Evaluados IF' = DISTINCTCOUNT(Alertas[id_contrato])
+		formatString: #,0
+		displayFolder: 2 Alertas
+		lineageTag: 17bd4475-bbfd-5f41-b528-173d164b1194
+
+	/// Contratos con alerta de Isolation Forest. Control: 127 (incluye 27 coincidentes).
+	measure 'Alertados IF' = IF([Evaluados IF] > 0, COALESCE(CALCULATE([Evaluados IF], Alertas[alerta_isolation_forest] = TRUE()), 0))
+		formatString: #,0
+		displayFolder: 2 Alertas
+		lineageTag: b46dbf02-ff1a-5334-9a89-2a3bbc10636f
+
+	/// Contratos con alerta de recurrencia. Control: 90 (incluye 27 coincidentes).
+	measure 'Alertados recurrencia' = IF([Evaluados IF] > 0, COALESCE(CALCULATE([Evaluados IF], Alertas[alerta_recurrencia] = TRUE()), 0))
+		formatString: #,0
+		displayFolder: 2 Alertas
+		lineageTag: b8dca26b-6663-5c3e-acd3-4dfa45fc1a75
+
+	/// Contratos con al menos una alerta (unión). Control: 190, no 217.
+	measure 'Union alertas' = IF([Evaluados IF] > 0, COALESCE(CALCULATE([Evaluados IF], Alertas[alerta_integrada] = TRUE()), 0))
+		formatString: #,0
+		displayFolder: 2 Alertas
+		lineageTag: f7434ae8-05f6-55d4-9fe1-8aa0d2723cdb
+
+	/// Proporción de contratos evaluados con alerta. Control: 7,52 %.
+	measure 'Cobertura integrada' = DIVIDE([Union alertas], [Evaluados IF])
+		formatString: 0.00 %
+		displayFolder: 2 Alertas
+		lineageTag: d3710fc0-017a-5d8c-93b3-972fb0390da2
+
+	/// Segmentos con cobertura monetaria. Control: 47.
+	measure 'Segmentos monetarios' = DISTINCTCOUNT(Concentracion[id_segmento])
+		formatString: #,0
+		displayFolder: 3 Concentración
+		lineageTag: fa07ed00-56d9-51d0-86cf-c9a27774ca56
+
+	/// Segmentos que cumplen criterios de suficiencia. Control: 13.
+	measure 'Segmentos candidatos' = CALCULATE([Segmentos monetarios], Concentracion[elegible_concentracion] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Concentración
+		lineageTag: c9a4470c-6b0c-5fdd-9414-a2cf9872928f
+
+	/// Señales de concentración por segmento. Control: 3. No son alertas de contrato.
+	measure 'Alertas concentracion' = DISTINCTCOUNT(DetalleConc[id_alerta])
+		formatString: #,0
+		displayFolder: 3 Concentración
+		lineageTag: 606715a8-0c95-5fee-b9ec-a1b217bfa715
+
+	/// Cambio del HHI (escala 0-10.000) frente a la vigencia anterior. No se suma entre segmentos.
+	measure 'Cambio HHI' = SELECTEDVALUE(DetalleConc[HHI_cambio_original])
+		formatString: +#,0.00;-#,0.00;0
+		displayFolder: 3 Concentración
+		lineageTag: 17479130-c7fc-5a71-8f42-a5ec4b873b7c
+
+	/// Pares de recurrencia con al menos un contrato visible en el puente. Control: 45.
+	measure 'Pares recurrentes' = CALCULATE(DISTINCTCOUNT(Recurrencia[id_alerta]), TREATAS(VALUES(PuenteRec[id_alerta]), Recurrencia[id_alerta]))
+		formatString: #,0
+		displayFolder: 2 Alertas
+		lineageTag: d7f2b0df-d90b-5b28-a2f2-3e089e4617fe
+
+	/// Coincidencia IF-recurrencia sobre la unión. Control: 27/190 = 14,21 %.
+	measure 'Jaccard alertas' = DIVIDE(CALCULATE([Evaluados IF], Alertas[alerta_isolation_forest] = TRUE(), Alertas[alerta_recurrencia] = TRUE()), [Union alertas])
+		formatString: 0.00 %
+		displayFolder: 4 Evaluación
+		lineageTag: 4ab9e3f1-f435-5a24-b8f1-1f9eb52edf33
+
+	/// Devuelve 1 cuando el segmentador de la página 5 tiene un único contrato seleccionado.
+	measure 'Ficha visible' = IF(HASONEVALUE(Contratos[id_contrato]) && COUNTROWS(ALLSELECTED(Contratos[id_contrato])) = 1, 1, 0)
+		formatString: 0
+		displayFolder: 5 Consulta
+		lineageTag: 4f9e2c5d-d130-52f8-b60a-9cff27bdcd53
+
+	/// Filtra el detalle de Isolation Forest al contrato seleccionado.
+	measure 'Contrato visible en alertas' =
+			IF([Ficha visible] = 1,
+			CALCULATE([Evaluados IF],
+				TREATAS(VALUES(Contratos[id_contrato]), Alertas[id_contrato])))
+		formatString: #,0
+		displayFolder: 5 Consulta
+		lineageTag: ef60eb47-c6c5-57d7-bc7f-619fd04902c7
+
+	/// Estado de la alerta del contrato seleccionado.
+	measure 'Estado consulta' =
+			VAR idContrato = SELECTEDVALUE(Contratos[id_contrato])
+			VAR n = CALCULATE([Evaluados IF], TREATAS({idContrato}, Alertas[id_contrato]))
+			VAR origen = CALCULATE(SELECTEDVALUE(Alertas[origen_alerta]), TREATAS({idContrato}, Alertas[id_contrato]))
+			RETURN
+				IF([Ficha visible] <> 1, "Seleccione un contrato",
+					IF(COALESCE(n, 0) = 0, "No evaluado", origen))
+		displayFolder: 5 Consulta
+		lineageTag: 96c50e99-3d1a-5210-9705-acaaafaf307e
+
+	/// Filtra los pares de recurrencia del contrato seleccionado.
+	measure 'Par del contrato visible' =
+			VAR ids = CALCULATETABLE(VALUES(PuenteRec[id_alerta]),
+				TREATAS(VALUES(Contratos[id_contrato]), PuenteRec[id_contrato]))
+			RETURN
+				IF([Ficha visible] = 1 &&
+					CALCULATE(COUNTROWS(Recurrencia),
+						KEEPFILTERS(TREATAS(ids, Recurrencia[id_alerta]))) > 0, 1, 0)
+		formatString: 0
+		displayFolder: 5 Consulta
+		lineageTag: 9b25eb55-b186-5671-8de9-f6bba99344d1
+
+	column Nota
+		dataType: string
+		isHidden
+		lineageTag: e76097ad-07e6-54e9-9c4d-924ee3360988
+		summarizeBy: none
+		sourceColumn: Nota
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medidas = m
+		mode: import
+		source = #table(type table [Nota = text], {})
+
+	annotation PBI_ResultType = Table
+

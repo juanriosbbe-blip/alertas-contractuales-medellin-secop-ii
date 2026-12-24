@@ -1,0 +1,16 @@
+﻿tabla,registros,participa_en_relaciones,relaciones_como_origen,relaciones_como_destino
+base_contractual_powerbi,2744,True,0,3
+dim_calendario,1096,True,2,0
+dim_proveedor,1377,True,5,0
+dim_segmento,50,True,6,0
+indicadores_concentracion,47,True,0,1
+participacion_proveedores,1918,True,0,2
+detalle_concentracion_powerbi,3,True,0,1
+alertas_integradas_powerbi,2528,True,0,2
+catalogo_alertas_powerbi,48,False,0,0
+detalle_recurrencia_powerbi,45,True,1,1
+puente_recurrencia_contratos,90,True,0,4
+evaluacion_alertas,47,False,0,0
+evaluacion_isolation_forest,55,False,0,0
+control_calidad_etl,5,False,0,0
+detalle_exclusiones_etl,103,False,0,0

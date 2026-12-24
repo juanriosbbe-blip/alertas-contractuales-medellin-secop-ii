@@ -1,0 +1,13 @@
+﻿conjunto,variable,registros,faltantes,faltantes_pct
+Entrenamiento,log_valor,1108,0,0.0
+Entrenamiento,frecuencia_directa_acumulada,1108,0,0.0
+Entrenamiento,dias_anterior_directa,1108,590,53.24909747292419
+Entrenamiento,tiene_anterior_directa,1108,0,0.0
+Validación,log_valor,597,0,0.0
+Validación,frecuencia_directa_acumulada,597,0,0.0
+Validación,dias_anterior_directa,597,250,41.87604690117253
+Validación,tiene_anterior_directa,597,0,0.0
+Prueba,log_valor,823,0,0.0
+Prueba,frecuencia_directa_acumulada,823,0,0.0
+Prueba,dias_anterior_directa,823,394,47.87363304981774
+Prueba,tiene_anterior_directa,823,0,0.0

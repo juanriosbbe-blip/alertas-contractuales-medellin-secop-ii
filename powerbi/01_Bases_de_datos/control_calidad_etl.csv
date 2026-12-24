@@ -1,0 +1,6 @@
+﻿orden,etapa,dataframe_origen,registros,variables,contratos_unicos,id_nulos,id_duplicados,reduccion_registros,retencion_pct
+1,Integración SECOP II,contratos_integrados,2837,105,2837,0,0,,100.0
+2,Base previa a depuración,base_48,2837,108,2837,0,0,-0.0,100.0
+3,Depuración contractual,base_50,2744,110,2744,0,0,93.0,96.72
+4,Tratamiento de calidad,base_57,2744,117,2744,0,0,-0.0,96.72
+5,Elegibilidad monetaria,base_58,2734,117,2734,0,0,10.0,96.37

@@ -1,0 +1,16 @@
+﻿tabla,componente,registros,variables,celdas_nulas,filas_duplicadas,tamano_kb
+base_contractual_powerbi,Base contractual,2744,32,10,0,5731.13
+dim_calendario,Dimensión,1096,15,0,0,434.95
+dim_proveedor,Dimensión,1377,7,0,0,243.52
+dim_segmento,Dimensión,50,8,0,0,17.0
+indicadores_concentracion,Concentración contractual,47,17,229,0,24.58
+participacion_proveedores,Concentración contractual,1918,12,0,0,1044.97
+detalle_concentracion_powerbi,Concentración contractual,3,17,0,0,1.93
+alertas_integradas_powerbi,Detección e integración de alertas,2528,18,3672,0,2041.38
+catalogo_alertas_powerbi,Detección e integración de alertas,48,14,90,0,34.88
+detalle_recurrencia_powerbi,Detección e integración de alertas,45,27,0,0,65.19
+puente_recurrencia_contratos,Detección e integración de alertas,90,10,0,0,67.37
+evaluacion_alertas,Evaluación y calidad,47,11,6,0,33.63
+evaluacion_isolation_forest,Evaluación y calidad,55,44,1608,0,48.98
+control_calidad_etl,Evaluación y calidad,5,10,1,0,1.19
+detalle_exclusiones_etl,Evaluación y calidad,103,6,0,0,52.48

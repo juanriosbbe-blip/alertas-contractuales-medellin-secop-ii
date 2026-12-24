@@ -1,0 +1,23 @@
+{
+    "titulo_proyecto": "Herramienta analítica para la generación de alertas sobre patrones contractuales atípicos en la administración central del Distrito de Medellín, 2023-2025",
+    "autores": [
+        "Nubia Margoth Guadir Cumbalaza",
+        "Juan Camilo Ríos Bermúdez",
+        "Yurley Yecenia Núñez Vergel"
+    ],
+    "institucion": "CUN",
+    "programa": "Especialización en Analítica de Datos",
+    "periodo_analizado": "2023-2025",
+    "fecha_extraccion_original": "2026-11-09",
+    "fecha_respaldo": "20261212_211233_476730",
+    "version": "Versión final del desarrollo en Python",
+    "semilla": 42,
+    "fuentes": [
+        "SECOP II - Procesos de contratación",
+        "SECOP II - Contratos electrónicos"
+    ],
+    "modelo_principal": "Isolation Forest histórico",
+    "modelo_complementario": "Isolation Forest temporal",
+    "estado_power_bi": "Archivos preparados y validados. Implementación del dashboard pendiente.",
+    "limitacion_extraccion": "No se dispone de los archivos brutos de la extracción histórica. Se conservaron los respaldos integrados disponibles."
+}

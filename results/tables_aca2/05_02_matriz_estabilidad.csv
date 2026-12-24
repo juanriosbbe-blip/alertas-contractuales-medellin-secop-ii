@@ -1,0 +1,6 @@
+﻿dimension,evaluacion,evidencia,interpretacion
+Contaminación,Variación entre 1 % y 10 %,04_07_sensibilidad_hiperparametros.csv,La cantidad de alertas depende del umbral de detección establecido.
+Número de árboles,"100, 200 y 300 árboles",04_07_sensibilidad_hiperparametros.csv,"Se mantienen cantidades similares, aunque pueden cambiar los contratos seleccionados."
+Semilla aleatoria,Cinco semillas y diez comparaciones,04_07_estabilidad_semillas.csv,Existe estabilidad parcial en la selección de contratos frente a la aleatoriedad.
+Validación temporal,"Entrenamiento 2023, validación 2024 y prueba 2025",04_07_resultados_temporales_finales.csv,El modelo conserva su capacidad de generar alertas en periodos posteriores al entrenamiento.
+Coincidencia entre modelos,Jaccard 2025: 0.4658,05_02_comparacion_modelos.csv,Existe coincidencia parcial entre el modelo histórico y el modelo temporal.

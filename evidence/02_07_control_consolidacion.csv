@@ -1,0 +1,13 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos en base general,2837,2837.0,Conforme
+Contratos en base depurada,2744,2744.0,Conforme
+Contratos en base monetaria,2734,2734.0,Conforme
+Registros excluidos,103,103.0,Conforme
+Identificadores nulos,0,0.0,Conforme
+Identificadores duplicados,0,0.0,Conforme
+Contratos depurados fuera de la base general,0,0.0,Conforme
+Contratos monetarios fuera de la base depurada,0,0.0,Conforme
+Contratos monetarios presentes en exclusiones,0,0.0,Conforme
+Contratos generales sin trazabilidad,0,0.0,Conforme
+Diferencias de identificadores históricos,0,0.0,Conforme
+Diferencias monetarias históricas,0,0.0,Conforme

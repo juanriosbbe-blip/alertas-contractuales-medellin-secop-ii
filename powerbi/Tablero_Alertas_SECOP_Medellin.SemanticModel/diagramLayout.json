@@ -1,0 +1,230 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1656.9257645037771,
+            "y": 582.6198435106196
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "577680cf-177a-5f32-aa56-f12ff0b3bfcb",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 801.04609672040067,
+            "y": 1115.2396870212392
+          },
+          "nodeIndex": "Alertas",
+          "nodeLineageTag": "eb950116-7a4b-58f5-82a6-d08131cc24e9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1940.9257645037771,
+            "y": 582.6198435106196
+          },
+          "nodeIndex": "Catalogo",
+          "nodeLineageTag": "a9685e61-fe72-53eb-b82d-1ad37e0057cc",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1304.3344535490382,
+            "y": 1066.5379981003246
+          },
+          "nodeIndex": "Concentracion",
+          "nodeLineageTag": "8fffa657-a33a-5e02-ade3-f4871d73d613",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 623.98344921516059,
+            "y": 84.388634377469316
+          },
+          "nodeIndex": "Contratos",
+          "nodeLineageTag": "16939e5e-fdc9-5070-9f39-a76a1326ea1f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1422.9257645037774,
+            "y": 712.784284906775
+          },
+          "nodeIndex": "DetalleConc",
+          "nodeLineageTag": "30147ae2-7f5b-5e92-b22f-591ac90f69f2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 280.65926200621561,
+            "y": -50
+          },
+          "nodeIndex": "DimCalendario",
+          "nodeLineageTag": "cdf0393c-f60e-54a5-bb1c-e093279a610a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 578.76297400292117,
+            "y": 657.09654299547537
+          },
+          "nodeIndex": "DimProveedor",
+          "nodeLineageTag": "459a0a36-7a80-5188-97fa-93a6e48cc2fa",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1017.2877666451121,
+            "y": 789.68162761399662
+          },
+          "nodeIndex": "DimSegmento",
+          "nodeLineageTag": "9c840340-67e7-5023-af68-607ea782dadb",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2224.9257645037769,
+            "y": 582.6198435106196
+          },
+          "nodeIndex": "ETL",
+          "nodeLineageTag": "742d8bed-aea8-5893-8754-3ce6b44f6107",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2508.9257645037769,
+            "y": 582.6198435106196
+          },
+          "nodeIndex": "EvalIF",
+          "nodeLineageTag": "dface3b0-7805-5187-8fee-f0ab98aa514d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2792.9257645037769,
+            "y": 582.6198435106196
+          },
+          "nodeIndex": "Evaluacion",
+          "nodeLineageTag": "e028c801-2454-502c-9f0b-cb4e1e8aca9f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3076.9257645037769,
+            "y": 620.6198435106196
+          },
+          "nodeIndex": "Exclusiones",
+          "nodeLineageTag": "4ce7b6b8-8632-5bd2-aa6a-7c3842228471",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 873.91797664139108,
+            "y": 437.774164965964
+          },
+          "nodeIndex": "Participacion",
+          "nodeLineageTag": "40706323-d391-5481-9ad5-88f567072c21",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.99623679950173,
+            "y": 303.73961401265342
+          },
+          "nodeIndex": "PuenteRec",
+          "nodeLineageTag": "f0db3bf4-cbc9-5c05-8059-3aed04c8ee4f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 544.12597895102624
+          },
+          "nodeIndex": "Recurrencia",
+          "nodeLineageTag": "cdf43091-917a-5a1d-abd9-477737357028",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 28.238486646167075,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

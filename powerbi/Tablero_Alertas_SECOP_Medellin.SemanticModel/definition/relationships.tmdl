@@ -1,0 +1,57 @@
+relationship 7ff0a44e-8222-5b2d-913b-e060078b4238
+	fromColumn: Contratos.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship 3d8ffe81-d70b-50f5-b414-e89a104328ae
+	fromColumn: Alertas.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship bdfb06f0-d270-55ef-83a3-9c4565bd97f0
+	fromColumn: Concentracion.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship 5f0f09f4-94b8-5bb1-981b-6818f3e25585
+	fromColumn: Participacion.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship 1a943b55-7998-5037-872b-dfe281e4204a
+	fromColumn: DetalleConc.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship 18640b57-9465-5442-9abc-f0e92ce54235
+	fromColumn: PuenteRec.id_segmento
+	toColumn: DimSegmento.id_segmento
+
+relationship 618a2163-b9c3-52be-a671-38906793c0f6
+	fromColumn: Contratos.id_proveedor
+	toColumn: DimProveedor.id_proveedor
+
+relationship ce9d0611-1ed3-549c-a95d-564ee29f12ca
+	fromColumn: Alertas.id_proveedor
+	toColumn: DimProveedor.id_proveedor
+
+relationship 0c1f1538-2566-5bc4-b36d-cf4a83ee3b7a
+	fromColumn: Participacion.id_proveedor
+	toColumn: DimProveedor.id_proveedor
+
+relationship 08f6f309-2bd3-53b0-a3c2-803048fc3aa0
+	fromColumn: Recurrencia.id_proveedor
+	toColumn: DimProveedor.id_proveedor
+
+relationship 193a6ff0-4e15-5344-861f-96f088642174
+	fromColumn: PuenteRec.id_proveedor
+	toColumn: DimProveedor.id_proveedor
+
+relationship f5c388a8-e4b0-5cfb-9047-d8957e200fc2
+	fromColumn: Contratos.fecha_de_firma
+	toColumn: DimCalendario.fecha
+
+relationship 363d936a-5fb8-5c2f-a7cb-6a5de047b645
+	fromColumn: PuenteRec.fecha_de_firma
+	toColumn: DimCalendario.fecha
+
+relationship 95e70660-fbbf-5da1-b9db-bfc9eca77ae6
+	isActive: false
+	fromColumn: PuenteRec.id_alerta
+	toColumn: Recurrencia.id_alerta
+

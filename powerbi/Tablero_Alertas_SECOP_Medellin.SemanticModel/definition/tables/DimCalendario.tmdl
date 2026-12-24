@@ -1,0 +1,174 @@
+/// Calendario 2023-2025.
+table DimCalendario
+	lineageTag: cdf0393c-f60e-54a5-bb1c-e093279a610a
+	dataCategory: Time
+
+	column fecha
+		dataType: dateTime
+		isKey
+		formatString: Long Date
+		lineageTag: 836102dd-7b9e-50aa-9e9b-b8c0ee7fc859
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column id_fecha
+		dataType: int64
+		formatString: 0
+		lineageTag: 2c05f953-4a85-5536-a088-73f615237d7a
+		summarizeBy: none
+		sourceColumn: id_fecha
+
+		annotation SummarizationSetBy = User
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: d91daa3e-6959-5be6-88c8-9d56b141f180
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column semestre
+		dataType: int64
+		formatString: #,0
+		lineageTag: f642e285-b006-55c7-b8e5-a1de9139269d
+		summarizeBy: none
+		sourceColumn: semestre
+
+		annotation SummarizationSetBy = User
+
+	column trimestre
+		dataType: int64
+		formatString: #,0
+		lineageTag: a1de8b10-4852-5de0-a1a9-a2f10e59f858
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = User
+
+	column anio_trimestre
+		dataType: string
+		lineageTag: 45697f07-e726-56e0-bad3-3921749b37b8
+		summarizeBy: none
+		sourceColumn: anio_trimestre
+
+		annotation SummarizationSetBy = User
+
+	column mes
+		dataType: int64
+		formatString: #,0
+		lineageTag: 588bb775-9cf6-565e-9df6-77918c6a4b8c
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = User
+
+	column nombre_mes
+		dataType: string
+		lineageTag: 4fb6349d-e0c7-56a3-89ca-f7fa8dd1727d
+		summarizeBy: none
+		sourceColumn: nombre_mes
+		sortByColumn: mes
+
+		annotation SummarizationSetBy = User
+
+	column mes_abreviado
+		dataType: string
+		lineageTag: b3f5aa83-5033-5517-acac-5c7b17e5dfea
+		summarizeBy: none
+		sourceColumn: mes_abreviado
+		sortByColumn: mes
+
+		annotation SummarizationSetBy = User
+
+	column anio_mes
+		dataType: string
+		lineageTag: df71d920-0727-50f2-9d25-5c9a970a10ab
+		summarizeBy: none
+		sourceColumn: anio_mes
+		sortByColumn: orden_anio_mes
+
+		annotation SummarizationSetBy = User
+
+	column orden_anio_mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 7f34be33-d113-5d64-a390-f06889788b09
+		summarizeBy: none
+		sourceColumn: orden_anio_mes
+
+		annotation SummarizationSetBy = User
+
+	column dia
+		dataType: int64
+		formatString: #,0
+		lineageTag: 46f05ae8-0c67-5f53-b7bd-cebebade62c5
+		summarizeBy: none
+		sourceColumn: dia
+
+		annotation SummarizationSetBy = User
+
+	column dia_semana
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0d0c75d6-ddc9-530a-80b3-3546eaa94bf4
+		summarizeBy: none
+		sourceColumn: dia_semana
+
+		annotation SummarizationSetBy = User
+
+	column nombre_dia
+		dataType: string
+		lineageTag: 5ce827df-81e7-525e-96da-93d53860f566
+		summarizeBy: none
+		sourceColumn: nombre_dia
+		sortByColumn: dia_semana
+
+		annotation SummarizationSetBy = User
+
+	column es_fin_de_semana
+		dataType: boolean
+		lineageTag: 58b88a34-4107-5d96-81df-45663aeb73e6
+		summarizeBy: none
+		sourceColumn: es_fin_de_semana
+
+		annotation SummarizationSetBy = User
+
+	partition DimCalendario = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_calendario.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"fecha", type datetime},
+						{"id_fecha", Int64.Type},
+						{"anio", Int64.Type},
+						{"semestre", Int64.Type},
+						{"trimestre", Int64.Type},
+						{"anio_trimestre", type text},
+						{"mes", Int64.Type},
+						{"nombre_mes", type text},
+						{"mes_abreviado", type text},
+						{"anio_mes", type text},
+						{"orden_anio_mes", Int64.Type},
+						{"dia", Int64.Type},
+						{"dia_semana", Int64.Type},
+						{"nombre_dia", type text},
+						{"es_fin_de_semana", type logical}
+					}, "en-US"),
+				    // Fecha sin hora para relacionar con DimCalendario[fecha]
+				    SoloFecha = Table.TransformColumns(Tipos, {{"fecha", DateTime.Date, type date}})
+				in
+				    SoloFecha
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,17 @@
+﻿control,cumple,resultado
+Correspondencia de proveedores monetarios,True,Conforme
+Dimensión de proveedores completa,True,Conforme
+Proveedores monetarios incluidos en dimensión,True,Conforme
+Formato SHA-256 válido,True,Conforme
+Identificadores vinculados a dimensión,True,Conforme
+Correspondencia de alertas IF,True,Conforme
+Correspondencia de alertas de recurrencia,True,Conforme
+Correspondencia de alertas integradas,True,Conforme
+Correspondencia de alertas coincidentes,True,Conforme
+Coherencia de la unión de alertas,True,Conforme
+Correspondencia de contratos monetarios,True,Conforme
+Correspondencia individual de valores,True,Conforme
+Correspondencia de pares de recurrencia,True,Conforme
+Etiquetas de proveedores sin nulos,True,Conforme
+Etiquetas de proveedores únicas,True,Conforme
+Formato de etiquetas reconocido,True,Conforme

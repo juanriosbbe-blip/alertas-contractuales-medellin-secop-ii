@@ -1,0 +1,148 @@
+/// Catálogo de alertas (48). Mezcla unidades: par de contratos y segmento.
+table Catalogo
+	lineageTag: a9685e61-fe72-53eb-b82d-1ad37e0057cc
+
+	column id_alerta
+		dataType: string
+		lineageTag: 6697b5b9-087a-5674-9b8b-988f33b0437b
+		summarizeBy: none
+		sourceColumn: id_alerta
+
+		annotation SummarizationSetBy = User
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: c0be1a6e-7021-53de-850d-628de2d0921e
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: b0e71d76-8108-5f9c-9245-86cbc2842567
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column tipo_alerta_general
+		dataType: string
+		lineageTag: 0552f068-a2d6-5a5a-8602-ce829ccb6c45
+		summarizeBy: none
+		sourceColumn: tipo_alerta_general
+
+		annotation SummarizationSetBy = User
+
+	column unidad_analisis
+		dataType: string
+		lineageTag: 833a6d5a-d63c-5472-9fb9-80c88493f43a
+		summarizeBy: none
+		sourceColumn: unidad_analisis
+
+		annotation SummarizationSetBy = User
+
+	column estado_revision
+		dataType: string
+		lineageTag: a432f0f0-c97d-519d-aed7-7d34395c098a
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = User
+
+	column regla_analitica
+		dataType: string
+		lineageTag: a6d51121-1259-59c3-96d6-052f6eb31a7a
+		summarizeBy: none
+		sourceColumn: regla_analitica
+
+		annotation SummarizationSetBy = User
+
+	column tratamiento_recomendado
+		dataType: string
+		lineageTag: cfcd7d1f-f4b3-5fdb-87eb-ba8f8bd41af3
+		summarizeBy: none
+		sourceColumn: tratamiento_recomendado
+
+		annotation SummarizationSetBy = User
+
+	column fuente
+		dataType: string
+		lineageTag: 653b072a-119a-55ea-a12b-f361db4e6b60
+		summarizeBy: none
+		sourceColumn: fuente
+
+		annotation SummarizationSetBy = User
+
+	column tecnica_analitica
+		dataType: string
+		lineageTag: 04d119f0-decb-5196-8845-26f1787dbc1e
+		summarizeBy: none
+		sourceColumn: tecnica_analitica
+
+		annotation SummarizationSetBy = User
+
+	column tiene_tratamiento_documentado
+		dataType: boolean
+		lineageTag: 90c58884-b2aa-5103-b604-f83a224e75c8
+		summarizeBy: none
+		sourceColumn: tiene_tratamiento_documentado
+
+		annotation SummarizationSetBy = User
+
+	column tiene_fuente_documentada
+		dataType: boolean
+		lineageTag: ea62ef46-9075-5163-85bc-889a329b12df
+		summarizeBy: none
+		sourceColumn: tiene_fuente_documentada
+
+		annotation SummarizationSetBy = User
+
+	column completitud_documental_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 7f2d3ecb-29ca-58e0-ac9f-d8b1351bcef9
+		summarizeBy: none
+		sourceColumn: completitud_documental_pct
+
+		annotation SummarizationSetBy = User
+
+	column estado_documental
+		dataType: string
+		lineageTag: 572339d2-670f-533d-9e17-0c09d4492da4
+		summarizeBy: none
+		sourceColumn: estado_documental
+
+		annotation SummarizationSetBy = User
+
+	partition Catalogo = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "catalogo_alertas_powerbi.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_alerta", type text},
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"tipo_alerta_general", type text},
+						{"unidad_analisis", type text},
+						{"estado_revision", type text},
+						{"regla_analitica", type text},
+						{"tratamiento_recomendado", type text},
+						{"fuente", type text},
+						{"tecnica_analitica", type text},
+						{"tiene_tratamiento_documentado", type logical},
+						{"tiene_fuente_documentada", type logical},
+						{"completitud_documental_pct", type number},
+						{"estado_documental", type text}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

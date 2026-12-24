@@ -1,0 +1,4 @@
+﻿metodo,contratos_identificados,contratos_evaluados,cobertura_pct
+Isolation Forest,127,2528,5.023734177215189
+Recurrencia contractual,90,2528,3.5601265822784813
+Integración de ambos métodos,190,2528,7.515822784810126

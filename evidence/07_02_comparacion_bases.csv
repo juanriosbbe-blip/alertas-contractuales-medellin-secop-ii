@@ -1,0 +1,4 @@
+﻿base,registros_originales,registros_actuales,variables_originales,variables_actuales,ids_coincidentes,ids_solo_original,ids_solo_actual,valor_original,valor_actual,diferencia_monetaria,cumple
+Base contractual general,2837,2837,105,129,2837,0,0,4183120223597.4805,4183120223597.4805,0.0,True
+Base contractual depurada,2744,2744,117,134,2744,0,0,4183120223593.4805,4183120223593.4805,0.0,True
+Base de análisis monetario,2734,2734,117,134,2734,0,0,4183120223456.4805,4183120223456.4805,0.0,True

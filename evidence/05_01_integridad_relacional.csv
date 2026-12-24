@@ -1,0 +1,11 @@
+﻿control,cumple,resultado
+Contratos de directa incluidos en la base monetaria,True,Conforme
+Alertas IF incluidas en contratación directa,True,Conforme
+Alertas de recurrencia incluidas en contratación directa,True,Conforme
+Correspondencia exacta de contratos con recurrencia,True,Conforme
+Correspondencia de la unión de alertas,True,Conforme
+Ausencia de duplicados en alertas integradas,True,Conforme
+Ausencia de duplicados en el catálogo,True,Conforme
+Correspondencia de pares históricos,True,Conforme
+Coherencia del total de contratos evaluados,True,Conforme
+Separación del entrenamiento y prueba,True,Conforme

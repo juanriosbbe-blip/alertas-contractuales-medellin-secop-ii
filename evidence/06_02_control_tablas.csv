@@ -1,0 +1,14 @@
+﻿control,cumple,resultado
+Recuperación de las 15 tablas,True,Conforme
+Nombres originales conservados,True,Conforme
+Tablas con registros,True,Conforme
+Estructura original de columnas conservada,True,Conforme
+Cantidad de registros conservada,True,Conforme
+Identificadores contractuales únicos,True,Conforme
+Correspondencia con la base depurada,True,Conforme
+Correspondencia con población evaluada por IF,True,Conforme
+Identificadores únicos en alertas integradas,True,Conforme
+Correspondencia de identificadores del catálogo,True,Conforme
+Identificadores únicos en el catálogo,True,Conforme
+Correspondencia cuantitativa de resultados,True,Conforme
+Variables inventariadas completamente,True,Conforme

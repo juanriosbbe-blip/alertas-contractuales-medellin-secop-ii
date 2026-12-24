@@ -1,0 +1,5 @@
+﻿tipo_alerta,contratos,interpretacion,revision_sugerida
+Solo Isolation Forest,100,Combinación atípica de características monetarias y temporales,"Verificar valor, frecuencia de contratación, intervalos y justificación contractual"
+Solo recurrencia,63,Similitud textual y proximidad temporal entre contratos,"Comparar objetos, obligaciones, alcance, referencias y estudios previos"
+Ambos métodos,27,Coincidencia de señales estadísticas y textuales,Realizar una revisión conjunta de las características estadísticas y documentales
+Sin alerta,2338,Contrato no seleccionado por los criterios analíticos aplicados,Mantener los procedimientos ordinarios de seguimiento y control

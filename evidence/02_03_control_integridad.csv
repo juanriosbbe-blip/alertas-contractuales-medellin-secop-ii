@@ -1,0 +1,13 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Total de contratos,2837,2837,Conforme
+Contratos únicos,2837,2837,Conforme
+Contratos con valor cero,92,92,Conforme
+Contratos con valor positivo,2745,2745,Conforme
+Contratos con valor negativo,0,0,Conforme
+Valores no numéricos,0,0,Conforme
+Fechas de firma válidas,2837,2837,Conforme
+Fechas de inicio válidas,2832,2832,Conforme
+Fechas de finalización válidas,2837,2837,Conforme
+Inicio anterior a la firma,1,1,Conforme
+Fin anterior al inicio,0,0,Conforme
+Fin anterior a la firma,0,0,Conforme

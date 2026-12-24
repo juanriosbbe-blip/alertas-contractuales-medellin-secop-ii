@@ -1,0 +1,8 @@
+﻿hallazgo_objetivo_1,aplicacion_objetivo_2,numeral_destino
+Diferencias temporales,Segmentación por año,4.2
+Heterogeneidad entre modalidades y categorías,Segmentación y evaluación de comparabilidad,4.1 - 4.2
+Elevada dispersión y asimetría monetaria,Evaluación de transformaciones e ingeniería de características,4.3
+Disponibilidad de objetos contractuales,Representación textual mediante TF-IDF,4.4
+Diferencias en frecuencia y participación de proveedores,Indicadores de concentración contractual,4.1
+Presencia de valores extremos,Evaluación de patrones atípicos mediante Isolation Forest,4.5 - 4.7
+Contratación repetida de proveedores,Evaluación de recurrencia mediante similitud del coseno,4.8

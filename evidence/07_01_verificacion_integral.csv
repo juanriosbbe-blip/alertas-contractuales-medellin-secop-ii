@@ -1,0 +1,34 @@
+﻿componente,indicador,resultado_observado,resultado_esperado,diferencia,cumple,resultado
+Objetivo específico 1,Contratos de la base general,2837.0,2837.0,0.0,True,Conforme
+Objetivo específico 1,Contratos de la base depurada,2744.0,2744.0,0.0,True,Conforme
+Objetivo específico 1,Contratos aptos para análisis monetario,2734.0,2734.0,0.0,True,Conforme
+Objetivo específico 1,Contratos excluidos del análisis monetario,103.0,103.0,0.0,True,Conforme
+Objetivo específico 1,Valor contractual general,4183120223597.4805,4183120223597.48,0.00048828125,True,Conforme
+Objetivo específico 1,Valor contractual analizado,4183120223456.4805,4183120223456.48,0.00048828125,True,Conforme
+Objetivo específico 1,Vigencias analizadas,3.0,3.0,0.0,True,Conforme
+Objetivo específico 1,Modalidades de contratación,3.0,3.0,0.0,True,Conforme
+Objetivo específico 1,Proveedores analíticos,1371.0,1371.0,0.0,True,Conforme
+Objetivo específico 2,Segmentos con indicadores de concentración,47.0,47.0,0.0,True,Conforme
+Objetivo específico 2,Segmentos candidatos a comparación,13.0,13.0,0.0,True,Conforme
+Objetivo específico 2,Contratos evaluados con Isolation Forest,2528.0,2528.0,0.0,True,Conforme
+Objetivo específico 2,Alertas históricas de Isolation Forest,127.0,127.0,0.0,True,Conforme
+Objetivo específico 2,Pares de recurrencia contractual,45.0,45.0,0.0,True,Conforme
+Objetivo específico 2,Contratos con alertas de recurrencia,90.0,90.0,0.0,True,Conforme
+Objetivo específico 2,Señales de concentración contractual,3.0,3.0,0.0,True,Conforme
+Objetivo específico 2,Registros del catálogo de alertas,48.0,48.0,0.0,True,Conforme
+Objetivo específico 2,Contratos alertados por ambos métodos,27.0,27.0,0.0,True,Conforme
+Objetivo específico 2,Contratos únicos con alertas integradas,190.0,190.0,0.0,True,Conforme
+Objetivo específico 3,Controles de consistencia evaluados,30.0,30.0,0.0,True,Conforme
+Objetivo específico 3,Controles de estabilidad conformes,12.0,12.0,0.0,True,Conforme
+Objetivo específico 3,Controles de complementariedad conformes,10.0,10.0,0.0,True,Conforme
+Objetivo específico 3,Controles de trazabilidad conformes,16.0,16.0,0.0,True,Conforme
+Objetivo específico 3,Alertas del modelo temporal complementario,167.0,167.0,0.0,True,Conforme
+Objetivo específico 3,Contratos de prueba temporal 2025,823.0,823.0,0.0,True,Conforme
+Objetivo específico 3,Alertas de prueba temporal 2025,65.0,65.0,0.0,True,Conforme
+Preparación para Power BI,Tablas del modelo de datos,15.0,15.0,0.0,True,Conforme
+Preparación para Power BI,Campos acumulados,248.0,248.0,0.0,True,Conforme
+Preparación para Power BI,Registros acumulados,10156.0,10156.0,0.0,True,Conforme
+Preparación para Power BI,Campos documentados,248.0,248.0,0.0,True,Conforme
+Preparación para Power BI,Fórmulas documentadas,28.0,28.0,0.0,True,Conforme
+Preparación para Power BI,Relaciones con integridad referencial,14.0,14.0,0.0,True,Conforme
+Preparación para Power BI,Archivos exportados con integridad SHA-256,17.0,17.0,0.0,True,Conforme

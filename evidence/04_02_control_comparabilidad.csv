@@ -1,0 +1,17 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Segmentos evaluados,47,47.0,Conforme
+Contratos conservados,2734,2734.0,Conforme
+Segmentos clasificados,47,47.0,Conforme
+Segmentos históricos,50,50.0,Conforme
+Diferencias al reproducir criterios históricos,0,0.0,Conforme
+Segmentos duplicados,0,0.0,Conforme
+Contratos duplicados,0,0.0,Conforme
+Contratos sin clasificación,0,0.0,Conforme
+Contratos agrupados por tratamiento,2734,2734.0,Conforme
+Diferencia monetaria,0,-0.0,Conforme
+Participación contractual acumulada,100,100.0,Conforme
+Participación monetaria acumulada,100,100.0,Conforme
+Candidatos que incumplen criterios mínimos,0,0.0,Conforme
+Comparaciones válidas sin suficiencia en ambos años,0,0.0,Conforme
+Comparaciones entre años no consecutivos,0,0.0,Conforme
+Comparaciones interanuales duplicadas,0,0.0,Conforme

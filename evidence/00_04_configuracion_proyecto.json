@@ -1,0 +1,22 @@
+{
+    "anio_inicial": 2023,
+    "anio_final": 2025,
+    "fecha_extraccion": "2026-11-09",
+    "semilla": 42,
+    "modalidades": [
+        "Contratación directa",
+        "Mínima cuantía",
+        "Selección Abreviada de Menor Cuantía"
+    ],
+    "versiones": {
+        "Python": "3.13.18",
+        "Pandas": "2.2.3",
+        "NumPy": "2.4.6",
+        "Scikit-learn": "1.6.1",
+        "Matplotlib": "3.10.0",
+        "Seaborn": "0.13.2",
+        "Requests": "2.34.2"
+    },
+    "variables_respaldo": 30,
+    "sha256_respaldo": "7069c0b8a79ccefd462a79a116a4272309a7cee3d62bd73b300ddfbcdac4e94f"
+}

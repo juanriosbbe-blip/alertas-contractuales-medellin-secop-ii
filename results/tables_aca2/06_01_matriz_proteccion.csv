@@ -1,0 +1,7 @@
+﻿medida,procedimiento,estado,alcance
+Seudonimización,Generación de identificadores SHA-256,Aplicada,Sustitución de claves analíticas de proveedores
+Minimización de datos,Selección explícita de variables necesarias,Aplicada,Exclusión de nombres y documentos directos en la base de visualización
+Integridad de identificadores,Verificación de correspondencia y colisiones,Verificada mediante controles,Conservación de las relaciones analíticas
+Custodia de respaldos,Almacenamiento separado de bases originales y productos de visualización,Almacenamiento organizado,Separación de archivos de trabajo y resultados
+Control de acceso,Restricción de permisos sobre respaldos con información identificable,Requiere verificación de permisos,Prevención de accesos no autorizados
+Prevención de reidentificación,Reconocimiento del riesgo de vinculación con registros públicos de SECOP II,Limitación reconocida,La seudonimización no garantiza anonimato

@@ -1,0 +1,14 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos monetarios,2734,2734.0,Conforme
+Identificadores duplicados,0,0.0,Conforme
+Valores monetarios nulos,0,0.0,Conforme
+Valores no positivos,0,0.0,Conforme
+Valores originales no finitos,0,0.0,Conforme
+Valores logarítmicos no finitos,0,0.0,Conforme
+Contratos conservados después de transformación,2734,2734.0,Conforme
+Diferencia frente al valor monetario del ETL,0,0.0,Conforme
+Contratos agrupados por año,2734,2734.0,Conforme
+Contratos agrupados por modalidad,2734,2734.0,Conforme
+Contratos agrupados por categoría,2734,2734.0,Conforme
+Contratos eliminados por criterio IQR,0,0.0,Conforme
+Transformación logarítmica reversible,1,1.0,Conforme

@@ -1,0 +1,12 @@
+﻿parametro,configuracion
+ngram_range,"(1, 2)"
+sublinear_tf,True
+use_idf,True
+smooth_idf,True
+norm,l2
+min_df,1
+max_df,1.0
+stop_words,None
+max_features,None
+lowercase,True
+token_pattern,(?u)\b\w\w+\b

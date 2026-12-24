@@ -1,0 +1,73 @@
+﻿Celda,Descripcion,Resultado
+4,Conteo de procesos por año y modalidad,"REGISTROS Y PROCESOS ÚNICOS POR AÑO
+"
+4,Conteo de procesos por año y modalidad,"   anio             modalidad_de_contratacion total_registros procesos_unicos
+0  2023                  Contratación directa            1532            1477
+1  2023                        Mínima cuantía              70              66
+2  2023  Selección Abreviada de Menor Cuantía              95              83
+3  2024                  Contratación directa             967             908
+4  2024                        Mínima cuantía              62              58
+5  2024  Selección Abreviada de Menor Cuantía             126             108
+6  2025                  Contratación directa            1483            1340
+7  2025                        Mínima cuantía              48              44
+8  2025  Selección Abreviada de Menor Cuantía              75              66"
+4,Conteo de procesos por año y modalidad,"
+TOTAL DE REGISTROS:
+4458
+
+SUMA DE PROCESOS ÚNICOS POR GRUPO:
+4150
+"
+6,Extracción original de procesos,"Registros descargados: 1000
+Registros descargados: 2000
+Registros descargados: 3000
+Registros descargados: 4000
+Registros descargados: 4458
+
+EXTRACCIÓN FINALIZADA
+Total de registros: 4458
+Total de columnas: 57
+Procesos únicos: 4150
+
+Archivo CSV guardado correctamente.
+"
+43,Conteo de contratos por año y modalidad,"CONTRATOS DEL DISTRITO DE MEDELLÍN
+"
+43,Conteo de contratos por año y modalidad,"   anio             modalidad_de_contratacion  registros  contratos_unicos
+0  2023                  Contratación directa       1116              1116
+1  2023                        Mínima cuantía         54                54
+2  2023  Selección Abreviada de Menor Cuantía         23                23
+3  2024                  Contratación directa        668               668
+4  2024                        Mínima cuantía         48                48
+5  2024  Selección Abreviada de Menor Cuantía         34                34
+6  2025                  Contratación directa        846               846
+7  2025                        Mínima cuantía         29                29
+8  2025  Selección Abreviada de Menor Cuantía         19                19"
+43,Conteo de contratos por año y modalidad,"
+TOTAL DE REGISTROS:
+2837
+
+SUMA DE CONTRATOS ÚNICOS POR GRUPO:
+2837
+"
+45,Extracción original de contratos,"TOTAL CALCULADO DESDE LA TABLA:
+2837
+
+DETALLE POR AÑO:
+"
+45,Extracción original de contratos,"anio
+2023    1193
+2024     750
+2025     894
+Name: registros, dtype: int64"
+45,Extracción original de contratos,"Descargados: 1000
+Descargados: 2000
+Descargados: 2837
+
+EXTRACCIÓN FINALIZADA
+Registros: 2837
+Columnas: 95
+Contratos únicos: 2837
+
+Archivo CSV guardado correctamente.
+"

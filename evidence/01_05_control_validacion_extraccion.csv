@@ -1,0 +1,13 @@
+﻿control,valor_esperado,valor_obtenido,estado,tipo_evidencia
+Procesos: total de registros históricos,4458,4458,Conforme,Resultados históricos documentados
+Procesos: identificadores únicos históricos,4150,4150,Conforme,Resultados históricos documentados
+Procesos: variables originales,57,57,Conforme,Resultados históricos documentados
+Contratos: total de registros históricos,2837,2837,Conforme,Resultados históricos documentados
+Contratos: identificadores únicos históricos,2837,2837,Conforme,Resultados históricos documentados
+Contratos: variables originales,95,95,Conforme,Resultados históricos documentados
+Base integrada: total de registros,2837,2837,Conforme,Verificación sobre base integrada
+Base integrada: contratos únicos,2837,2837,Conforme,Verificación sobre base integrada
+Base integrada: total de variables,105,105,Conforme,Verificación sobre base integrada
+Base integrada: identificadores nulos,0,0,Conforme,Verificación sobre base integrada
+Base integrada: identificadores duplicados,0,0,Conforme,Verificación sobre base integrada
+Coincidencia por año y modalidad,9,9,Conforme,Verificación sobre base integrada

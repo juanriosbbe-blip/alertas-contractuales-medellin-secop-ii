@@ -1,0 +1,7 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Total de contratos,2837,2837,Conforme
+Objetos vacíos,0,0,Conforme
+Objetos con menos de 30 caracteres,3,3,Conforme
+Objetos distintos,1485,1485,Conforme
+Objetos que aparecen más de una vez,472,472,Conforme
+Contratos con objetos repetidos,1824,1824,Conforme

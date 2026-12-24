@@ -1,0 +1,13 @@
+﻿control,cumple,resultado
+Resultados de sensibilidad disponibles,True,Conforme
+Comparaciones entre semillas disponibles,True,Conforme
+Tres particiones temporales evaluadas,True,Conforme
+Total de contratos evaluados,True,Conforme
+Total de alertas temporales,True,Conforme
+Contratos de prueba,True,Conforme
+Alertas históricas de 2025,True,Conforme
+Alertas temporales de 2025,True,Conforme
+Alertas coincidentes,True,Conforme
+Índice de Jaccard válido,True,Conforme
+Umbral temporal constante,True,Conforme
+Separación entre entrenamiento y prueba,True,Conforme

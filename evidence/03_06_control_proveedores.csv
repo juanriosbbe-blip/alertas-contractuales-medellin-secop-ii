@@ -1,0 +1,20 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos analizados,2734,2734.0,Conforme
+Claves analíticas de proveedores,1371,1371.0,Conforme
+Claves analíticas nulas,0,0.0,Conforme
+Contratos duplicados,0,0.0,Conforme
+Contratos agrupados por proveedor,2734,2734.0,Conforme
+Diferencia monetaria frente al ETL,0,0.0,Conforme
+Diferencia monetaria agrupada por proveedor,0,-0.0,Conforme
+Proveedores agrupados por frecuencia,1371,1371.0,Conforme
+Contratos agrupados por frecuencia,2734,2734.0,Conforme
+Proveedores agrupados por continuidad,1371,1371.0,Conforme
+Proveedores agrupados por patrón temporal,1371,1371.0,Conforme
+Contratos agrupados por año,2734,2734.0,Conforme
+Contratos agrupados por modalidad,2734,2734.0,Conforme
+Contratos agrupados por categoría,2734,2734.0,Conforme
+Contratos agrupados por segmento,2734,2734.0,Conforme
+Identificadores seudonimizados únicos,1371,1371.0,Conforme
+Identificadores seudonimizados nulos,0,0.0,Conforme
+Participación monetaria total (%),100,100.0,Conforme
+Participación contractual total (%),100,100.0,Conforme

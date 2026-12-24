@@ -1,0 +1,5 @@
+﻿numeral,componente,controles,conformes,cumplimiento_pct
+5.1,Consistencia de los resultados,30,30,100.0
+5.2,Estabilidad de las alertas,12,12,100.0
+5.3,Complementariedad de los métodos,10,10,100.0
+5.4,Trazabilidad e interpretación,16,16,100.0

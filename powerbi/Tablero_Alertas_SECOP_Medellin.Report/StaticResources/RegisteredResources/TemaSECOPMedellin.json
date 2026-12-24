@@ -1,0 +1,58 @@
+{
+  "name": "Tema SECOP Medellin",
+  "dataColors": [
+    "#4F86BF",
+    "#D4A04C",
+    "#7B5BA6",
+    "#0F7C80",
+    "#17365D",
+    "#9AA5B1",
+    "#C8553D",
+    "#5B8C5A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#243447",
+  "tableAccent": "#17365D",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#17365D"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#17365D"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#243447"
+    }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F5F7FA"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

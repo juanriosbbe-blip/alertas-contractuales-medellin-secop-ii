@@ -1,0 +1,7 @@
+﻿indicador,resultado_historico,resultado_verificado,fuente_evidencia,estado
+Claves distintas en procesos,3974.0,3974.0,Evidencia histórica - PASO 27,Conforme
+Claves distintas en contratos,2816.0,2816.0,Base integrada,Conforme
+Claves coincidentes entre fuentes,2792.0,2792.0,Base integrada,Conforme
+Contratos con clave coincidente,2813.0,2813.0,Base integrada,Conforme
+Contratos sin coincidencia,24.0,24.0,Base integrada,Conforme
+Porcentaje de contratos vinculables,99.15,99.15,Base integrada,Conforme

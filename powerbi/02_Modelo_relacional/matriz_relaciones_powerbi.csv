@@ -1,0 +1,15 @@
+﻿tabla_origen,clave_origen,tabla_destino,clave_destino,registros_origen,registros_destino,cardinalidad_observada,cardinalidad_propuesta,direccion_filtro,claves_nulas_origen,claves_nulas_destino,claves_sin_correspondencia,integridad_referencial,estado_propuesto,observacion
+DimSegmento,id_segmento,Base contractual,id_segmento,50,2744,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimSegmento,id_segmento,Alertas integradas,id_segmento,50,2528,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimSegmento,id_segmento,Indicadores concentración,id_segmento,50,47,1:1,1:*,Única,0,0,0,True,Activa,Claves únicas en ambas tablas. Configurar 1:* con filtro único.
+DimSegmento,id_segmento,Participación proveedores,id_segmento,50,1918,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimSegmento,id_segmento,Detalle concentración,id_segmento,50,3,1:1,1:*,Única,0,0,0,True,Activa,Claves únicas en ambas tablas. Configurar 1:* con filtro único.
+DimSegmento,id_segmento,Tabla puente,id_segmento,50,90,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimProveedor,id_proveedor,Base contractual,id_proveedor,1377,2744,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimProveedor,id_proveedor,Alertas integradas,id_proveedor,1377,2528,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimProveedor,id_proveedor,Participación proveedores,id_proveedor,1377,1918,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimProveedor,id_proveedor,Detalle recurrencia,id_proveedor,1377,45,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimProveedor,id_proveedor,Tabla puente,id_proveedor,1377,90,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimCalendario,fecha,Base contractual,fecha_de_firma,1096,2744,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+DimCalendario,fecha,Tabla puente,fecha_de_firma,1096,90,1:*,1:*,Única,0,0,0,True,Activa,Relación unidireccional propuesta. Pendiente de prueba en Power BI Desktop.
+Detalle recurrencia,id_alerta,Tabla puente,id_alerta,45,90,1:*,1:*,Única,0,0,0,True,Inactiva,Mantener inactiva para evitar doble ruta de filtrado desde DimProveedor.

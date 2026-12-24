@@ -1,0 +1,188 @@
+/// Contratos de contratación directa evaluados por Isolation Forest y recurrencia (2.528). Granularidad: contrato.
+table Alertas
+	lineageTag: eb950116-7a4b-58f5-82a6-d08131cc24e9
+
+	column id_contrato
+		dataType: string
+		lineageTag: 6e7c5a0b-bf45-535d-b399-1f0ed25538f5
+		summarizeBy: none
+		sourceColumn: id_contrato
+
+		annotation SummarizationSetBy = User
+
+	column anio_modelo
+		dataType: int64
+		formatString: 0
+		lineageTag: ccb92a17-4f46-57c9-90ad-e7f301d27b82
+		summarizeBy: none
+		sourceColumn: anio_modelo
+
+		annotation SummarizationSetBy = User
+
+	column modalidad_de_contratacion
+		dataType: string
+		lineageTag: 6d0b4e2b-1460-58f7-ba9d-18ba11429720
+		summarizeBy: none
+		sourceColumn: modalidad_de_contratacion
+
+		annotation SummarizationSetBy = User
+
+	column valor_modelo
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 95eb9afc-ebd8-5449-80c3-196b91eef35a
+		summarizeBy: none
+		sourceColumn: valor_modelo
+
+		annotation SummarizationSetBy = User
+
+	column frecuencia_directa_anio
+		dataType: int64
+		formatString: #,0
+		lineageTag: 52ce7707-8e8c-5b5e-af70-027539a85a50
+		summarizeBy: none
+		sourceColumn: frecuencia_directa_anio
+
+		annotation SummarizationSetBy = User
+
+	column dias_anterior_directa
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f56facfb-4606-5a2c-9984-d7e896d5373c
+		summarizeBy: none
+		sourceColumn: dias_anterior_directa
+
+		annotation SummarizationSetBy = User
+
+	column puntaje_ajustado
+		dataType: double
+		formatString: #,0.00
+		lineageTag: a66196dc-e40e-53fc-bbf5-9027b80a916d
+		summarizeBy: none
+		sourceColumn: puntaje_ajustado
+
+		annotation SummarizationSetBy = User
+
+	column alerta_isolation_forest
+		dataType: boolean
+		lineageTag: 3080b10e-f97f-5bf9-ae82-1f1c3608bf3b
+		summarizeBy: none
+		sourceColumn: alerta_isolation_forest
+
+		annotation SummarizationSetBy = User
+
+	column alerta_recurrencia
+		dataType: boolean
+		lineageTag: fd454f3d-81d6-5968-9652-6ba1056984c5
+		summarizeBy: none
+		sourceColumn: alerta_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column origen_alerta
+		dataType: string
+		lineageTag: be99e879-6005-5f97-9631-8a3e4f3729b3
+		summarizeBy: none
+		sourceColumn: origen_alerta
+
+		annotation SummarizationSetBy = User
+
+	column id_alerta_recurrencia
+		dataType: string
+		lineageTag: 8248664c-c8d5-5f85-af3f-13fbff0f760b
+		summarizeBy: none
+		sourceColumn: id_alerta_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column prioridad_recurrencia
+		dataType: string
+		lineageTag: b6390826-0eb6-5145-b8a3-ae78ab1093f4
+		summarizeBy: none
+		sourceColumn: prioridad_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column id_proveedor
+		dataType: string
+		lineageTag: 8d80c0b3-c191-51c4-8fad-f8e4b1eaf0a4
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: c4242391-0c15-5303-a412-68f27137faf4
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column categoria_final_analitica
+		dataType: string
+		lineageTag: f69a8a17-934f-592b-92fe-d45f969fbf2d
+		summarizeBy: none
+		sourceColumn: categoria_final_analitica
+
+		annotation SummarizationSetBy = User
+
+	column clasificacion_complementaria
+		dataType: string
+		lineageTag: 7e393d79-802a-59c8-a006-5c40a1126998
+		summarizeBy: none
+		sourceColumn: clasificacion_complementaria
+
+		annotation SummarizationSetBy = User
+
+	column alerta_integrada
+		dataType: boolean
+		lineageTag: 9458036b-6a9c-5d33-bb95-3ff60f84a409
+		summarizeBy: none
+		sourceColumn: alerta_integrada
+
+		annotation SummarizationSetBy = User
+
+	column numero_tecnicas_alertadas
+		dataType: int64
+		formatString: #,0
+		lineageTag: dbbff693-e9b2-5e44-b033-e6f623615c73
+		summarizeBy: none
+		sourceColumn: numero_tecnicas_alertadas
+
+		annotation SummarizationSetBy = User
+
+	partition Alertas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "alertas_integradas_powerbi.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_contrato", type text},
+						{"anio_modelo", Int64.Type},
+						{"modalidad_de_contratacion", type text},
+						{"valor_modelo", type number},
+						{"frecuencia_directa_anio", Int64.Type},
+						{"dias_anterior_directa", type number},
+						{"puntaje_ajustado", type number},
+						{"alerta_isolation_forest", type logical},
+						{"alerta_recurrencia", type logical},
+						{"origen_alerta", type text},
+						{"id_alerta_recurrencia", type text},
+						{"prioridad_recurrencia", type text},
+						{"id_proveedor", type text},
+						{"id_segmento", type text},
+						{"categoria_final_analitica", type text},
+						{"clasificacion_complementaria", type text},
+						{"alerta_integrada", type logical},
+						{"numero_tecnicas_alertadas", Int64.Type}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

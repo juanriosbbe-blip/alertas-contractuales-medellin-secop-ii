@@ -1,0 +1,21 @@
+﻿tabla,variable,tipo_dato,registros,valores_nulos,valores_distintos,tratamiento
+base_contractual_powerbi,nombre_entidad,object,2744,0,1,Requiere revisión de contenido
+base_contractual_powerbi,referencia_del_contrato,object,2744,0,2726,Requiere revisión de contenido
+base_contractual_powerbi,id_proveedor,object,2744,0,1377,Identificador seudonimizado: verificar
+base_contractual_powerbi,url_secop,object,2744,0,2723,Requiere revisión de contenido
+dim_calendario,nombre_mes,object,1096,0,12,Requiere revisión de contenido
+dim_calendario,nombre_dia,object,1096,0,7,Requiere revisión de contenido
+dim_proveedor,id_proveedor,object,1377,0,1377,Identificador seudonimizado: verificar
+dim_proveedor,etiqueta_proveedor,object,1377,0,1377,Requiere revisión de contenido
+indicadores_concentracion,proveedores,int64,47,0,19,Requiere revisión de contenido
+indicadores_concentracion,variacion_proveedores_pct,float64,47,39,8,Requiere revisión de contenido
+participacion_proveedores,valor_proveedor,float64,1918,0,1380,Requiere revisión de contenido
+participacion_proveedores,id_proveedor,object,1918,0,1371,Identificador seudonimizado: verificar
+participacion_proveedores,ranking_proveedor,int64,1918,0,580,Requiere revisión de contenido
+alertas_integradas_powerbi,id_proveedor,object,2528,0,1234,Identificador seudonimizado: verificar
+detalle_recurrencia_powerbi,referencia_del_contrato_1,int64,45,0,45,Requiere revisión de contenido
+detalle_recurrencia_powerbi,referencia_del_contrato_2,int64,45,0,45,Requiere revisión de contenido
+detalle_recurrencia_powerbi,objeto_identico_81,bool,45,0,2,Requiere revisión de contenido
+detalle_recurrencia_powerbi,id_proveedor,object,45,0,18,Identificador seudonimizado: verificar
+puente_recurrencia_contratos,id_proveedor,object,90,0,18,Identificador seudonimizado: verificar
+evaluacion_isolation_forest,persistencia_referencia_pct,float64,55,53,2,Requiere revisión de contenido

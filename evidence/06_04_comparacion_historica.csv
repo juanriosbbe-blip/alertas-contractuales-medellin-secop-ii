@@ -1,0 +1,15 @@
+﻿relacion,cardinalidad_original,cardinalidad_recalculada,claves_huerfanas_original,claves_huerfanas_recalculadas,coincide
+1,1:*,1:*,0,0,True
+2,1:*,1:*,0,0,True
+3,1:1,1:1,0,0,True
+4,1:*,1:*,0,0,True
+5,1:1,1:1,0,0,True
+6,1:*,1:*,0,0,True
+7,1:*,1:*,0,0,True
+8,1:*,1:*,0,0,True
+9,1:*,1:*,0,0,True
+10,1:*,1:*,0,0,True
+11,1:*,1:*,0,0,True
+12,1:*,1:*,0,0,True
+13,1:*,1:*,0,0,True
+14,1:*,1:*,0,0,True

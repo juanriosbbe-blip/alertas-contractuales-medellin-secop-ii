@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Tablero_Alertas_SECOP_Medellin"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3f74b48a-e8f1-48a9-8d1f-775234c743d7"
+  }
+}

@@ -1,0 +1,3 @@
+﻿configuracion,n_estimators,contamination,max_samples,max_features,bootstrap,alertas_2023,jaccard_semillas_2023,jaccard_vs_base_2023,alertas_2024,jaccard_semillas_2024,jaccard_vs_base_2024,alertas_2025,jaccard_semillas_2025,jaccard_vs_base_2025
+Versión base,200,0.05,256,1.0,False,56,0.8678299089524664,1.0,46,0.8863213624950443,1.0,65,0.9129544584768465,1.0
+Mejor ensayo de Optuna,400,0.05,64,0.75,False,56,0.9447004419289018,0.6470588235294118,38,0.9370499419279905,0.4482758620689655,44,0.9253555780249411,0.4342105263157895

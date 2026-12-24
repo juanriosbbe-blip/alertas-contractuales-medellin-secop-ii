@@ -1,0 +1,7 @@
+﻿dimension,indicador,resultado,interpretacion
+Consistencia,Controles cuantitativos y relacionales,30/30,Correspondencia interna de los resultados.
+Estabilidad,Jaccard histórico vs. temporal 2025,0.4658,Coincidencia parcial entre las alertas de ambos modelos.
+Complementariedad,Contratos únicos con alertas,190,Ampliación de la cobertura de revisión.
+Complementariedad,Incremento frente al uso exclusivo de IF,49.61 %,Aporte adicional del análisis de recurrencia.
+Trazabilidad,Controles de trazabilidad conformes,16/16,Disponibilidad y vinculación de evidencias analíticas.
+Limitaciones,Limitaciones documentadas,12,Reconocimiento del alcance y las restricciones de la herramienta.

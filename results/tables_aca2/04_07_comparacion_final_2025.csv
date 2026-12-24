@@ -1,0 +1,11 @@
+﻿indicador,resultado
+Contratos comparados,823.0
+Alertas históricas,42.0
+Alertas temporales,65.0
+Alertas en ambos modelos,34.0
+Solo modelo histórico,8.0
+Solo modelo temporal,31.0
+Sin alertas en ambos modelos,750.0
+Índice de Jaccard,0.4657534246575342
+Acuerdo general (%),95.26123936816525
+Correlación de Spearman,0.7659210284590486

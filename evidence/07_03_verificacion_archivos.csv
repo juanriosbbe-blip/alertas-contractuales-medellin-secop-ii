@@ -1,0 +1,36 @@
+﻿archivo,descripcion,existe
+02_08_flujo_etl.png,Flujo de integración y depuración contractual,True
+03_02_contratos_por_anio.png,Distribución anual de contratos,True
+03_02_mapa_calor_mensual.png,Distribución mensual de la contratación,True
+03_02_valor_contractual_anual.png,Evolución anual del valor contractual,True
+03_03_comparacion_participaciones.png,Participación contractual por modalidad,True
+03_04_comparacion_participaciones_categoria.png,Participación contractual por categoría,True
+03_05_histograma_log1p.png,Distribución monetaria transformada,True
+03_05_boxplot_modalidad_log1p.png,Distribución monetaria por modalidad,True
+03_06_frecuencia_proveedores.png,Frecuencia contractual de proveedores,True
+04_01_distribucion_HHI.png,Distribución de la concentración contractual,True
+04_02_cobertura_segmentos.png,Cobertura de segmentos analíticos,True
+04_02_evolucion_HHI_comparables.png,Evolución de la concentración contractual,True
+04_03_distribucion_caracteristicas.png,Ingeniería de características,True
+04_04_evidencia_matriz_tfidf.png,Representación textual mediante TF-IDF,True
+04_05_particiones_temporales.png,Separación temporal de los datos,True
+04_06_distribucion_puntajes_if.png,Distribución de puntajes de anomalía,True
+04_06_puntajes_ordenados_umbral.png,Umbral de detección de Isolation Forest,True
+04_07_sensibilidad_contaminacion.png,Sensibilidad del parámetro de contaminación,True
+04_07_evaluacion_temporal_final.png,Resultados de la evaluación temporal,True
+04_08_depuracion_pares_recurrencia.png,Identificación de recurrencia contractual,True
+04_09_01_diagrama_venn_alertas.png,Intersección y unión de las alertas de Isolation Forest y recurrencia contractual,True
+04_07_sensibilidad_hiperparametros.csv,Evaluación de hiperparámetros,True
+04_07_resultados_temporales_finales.csv,Resultados por partición temporal,True
+04_08_resumen_recurrencia.csv,Resumen de recurrencia contractual,True
+04_09_alertas_integradas.csv,Consolidación de alertas,True
+04_09_alertas_por_vigencia.csv,Distribución anual de alertas,True
+05_01_resumen_consistencia.csv,Evaluación de consistencia,True
+05_02_matriz_estabilidad.csv,Evaluación de estabilidad,True
+05_03_indicadores_complementariedad.csv,Complementariedad de las técnicas,True
+05_04_matriz_trazabilidad_alertas.csv,Trazabilidad de las alertas,True
+05_05_matriz_limitaciones.csv,Limitaciones metodológicas,True
+05_05_sintesis_objetivo_3.csv,Síntesis de evaluación de resultados,True
+07_01_resumen_verificacion.csv,Verificación integral de resultados,True
+07_02_mejoras_metodologicas.csv,Mejoras metodológicas incorporadas,True
+07_02_comparacion_modelos.csv,Comparación de modelos Isolation Forest,True

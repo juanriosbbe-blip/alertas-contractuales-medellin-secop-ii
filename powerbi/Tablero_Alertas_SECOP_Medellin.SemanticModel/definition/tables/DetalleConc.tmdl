@@ -1,0 +1,182 @@
+/// Señales de concentración 2025 (3). Granularidad: segmento.
+table DetalleConc
+	lineageTag: 30147ae2-7f5b-5e92-b22f-591ac90f69f2
+
+	column id_alerta
+		dataType: string
+		lineageTag: 5ecc3fbb-31f2-54be-9ac1-ab3b50d65de7
+		summarizeBy: none
+		sourceColumn: id_alerta
+
+		annotation SummarizationSetBy = User
+
+	column categoria
+		dataType: string
+		lineageTag: 18c036ce-5310-57e9-a753-a69d81bdf0ba
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = User
+
+	column contratos_2025_original
+		dataType: int64
+		formatString: #,0
+		lineageTag: c0e96fcc-0fd6-56dc-a68d-d10c7aa0aa69
+		summarizeBy: none
+		sourceColumn: contratos_2025_original
+
+		annotation SummarizationSetBy = User
+
+	column contratos_2025_consolidado
+		dataType: int64
+		formatString: #,0
+		lineageTag: 238ac8fe-7ce1-5780-a401-39d1f3c1fc7a
+		summarizeBy: none
+		sourceColumn: contratos_2025_consolidado
+
+		annotation SummarizationSetBy = User
+
+	column CR1_cambio_original
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4679181d-d8bd-5de8-9bbd-5e411e2840af
+		summarizeBy: none
+		sourceColumn: CR1_cambio_original
+
+		annotation SummarizationSetBy = User
+
+	column CR1_cambio_consolidado
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 771a2f1a-0db0-59d6-a400-f7fbc5f65671
+		summarizeBy: none
+		sourceColumn: CR1_cambio_consolidado
+
+		annotation SummarizationSetBy = User
+
+	column HHI_cambio_original
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 254aee83-8f47-5a9e-8ac5-655be87077ed
+		summarizeBy: none
+		sourceColumn: HHI_cambio_original
+
+		annotation SummarizationSetBy = User
+
+	column HHI_cambio_consolidado
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b3bc2da4-36fd-57e4-b5ed-2286c548e0c9
+		summarizeBy: none
+		sourceColumn: HHI_cambio_consolidado
+
+		annotation SummarizationSetBy = User
+
+	column senal_original
+		dataType: boolean
+		lineageTag: 657f13ed-b0eb-5ead-af9c-a649b7aec09b
+		summarizeBy: none
+		sourceColumn: senal_original
+
+		annotation SummarizationSetBy = User
+
+	column senal_consolidada
+		dataType: boolean
+		lineageTag: fc0ba013-e44b-5bf4-97be-a7ef9fde1956
+		summarizeBy: none
+		sourceColumn: senal_consolidada
+
+		annotation SummarizationSetBy = User
+
+	column persistencia
+		dataType: string
+		lineageTag: f48711e1-e6e7-5515-bd7b-c50405255112
+		summarizeBy: none
+		sourceColumn: persistencia
+
+		annotation SummarizationSetBy = User
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e52c2d4-fe3c-5b9a-af21-944a43c69fde
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: 274c2e34-26a6-5254-b5db-755c105739a8
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: 8538aeaf-fd4c-5960-89e7-cb202704d67b
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column diferencia_contratos
+		dataType: int64
+		formatString: #,0
+		lineageTag: af41ce5c-d3c1-52a6-97ee-adb03532cda0
+		summarizeBy: none
+		sourceColumn: diferencia_contratos
+
+		annotation SummarizationSetBy = User
+
+	column reduccion_contratos_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e5c5586b-6aaa-570d-9903-3c808ffc7b0a
+		summarizeBy: none
+		sourceColumn: reduccion_contratos_pct
+
+		annotation SummarizationSetBy = User
+
+	column alerta_persistente
+		dataType: boolean
+		lineageTag: 04cc23c5-d937-5c63-95bd-a7ffbf64ec60
+		summarizeBy: none
+		sourceColumn: alerta_persistente
+
+		annotation SummarizationSetBy = User
+
+	partition DetalleConc = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "detalle_concentracion_powerbi.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_alerta", type text},
+						{"categoria", type text},
+						{"contratos_2025_original", Int64.Type},
+						{"contratos_2025_consolidado", Int64.Type},
+						{"CR1_cambio_original", type number},
+						{"CR1_cambio_consolidado", type number},
+						{"HHI_cambio_original", type number},
+						{"HHI_cambio_consolidado", type number},
+						{"senal_original", type logical},
+						{"senal_consolidada", type logical},
+						{"persistencia", type text},
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"id_segmento", type text},
+						{"diferencia_contratos", Int64.Type},
+						{"reduccion_contratos_pct", type number},
+						{"alerta_persistente", type logical}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

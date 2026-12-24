@@ -1,0 +1,22 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos directos,2528,2528,Conforme
+Contratos de entrenamiento,1108,1108,Conforme
+Contratos de validación,597,597,Conforme
+Contratos de prueba,823,823,Conforme
+Identificadores duplicados,0,0,Conforme
+Solapamiento entre particiones,0,0,Conforme
+Diferencias en cobertura contractual,0,0,Conforme
+Orden cronológico entrenamiento-validación,1,1,Conforme
+Orden cronológico validación-prueba,1,1,Conforme
+Intervalos negativos,0,0,Conforme
+Antecedentes simultáneos o futuros,0,0,Conforme
+Frecuencia acumulada superior a la anual,0,0,Conforme
+Diferencias al reconstruir cortes temporales,0,0,Conforme
+Imputación ajustada con mediana de 2023,1,1,Conforme
+Cambios del pipeline después de transformar,0,0,Conforme
+Valores faltantes posteriores,0,0,Conforme
+Valores infinitos posteriores,0,0,Conforme
+Variables continuas con media distinta de cero,0,0,Conforme
+Variables continuas con desviación distinta de uno,0,0,Conforme
+Características por matriz,4,4,Conforme
+Indicadores binarios modificados,0,0,Conforme

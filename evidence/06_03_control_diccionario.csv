@@ -1,0 +1,10 @@
+﻿control,cumple,resultado
+Diccionario original recuperado,True,Conforme
+Hojas del diccionario recuperadas,True,Conforme
+Hoja principal identificada,True,Conforme
+Correspondencia con las 15 tablas,True,Conforme
+Cobertura de los 248 campos,True,Conforme
+Ausencia de campos sin documentar,True,Conforme
+Ausencia de campos ajenos al modelo,True,Conforme
+Ausencia de campos documentados duplicados,True,Conforme
+Inventario completo de valores nulos,True,Conforme

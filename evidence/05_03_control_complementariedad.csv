@@ -1,0 +1,11 @@
+﻿control,cumple,resultado
+Alertas individuales de Isolation Forest,True,Conforme
+Contratos identificados por recurrencia,True,Conforme
+Contratos coincidentes,True,Conforme
+Contratos únicos identificados,True,Conforme
+Correspondencia con las alertas integradas,True,Conforme
+Coherencia de los conjuntos exclusivos,True,Conforme
+Ausencia de duplicidades entre grupos exclusivos,True,Conforme
+Índice de Jaccard válido,True,Conforme
+Integración amplía la cobertura individual,True,Conforme
+Concentración conservada como unidad independiente,True,Conforme

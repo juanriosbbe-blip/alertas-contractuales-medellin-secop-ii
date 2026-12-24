@@ -1,0 +1,81 @@
+﻿id_experimento,bloque,modelo,configuracion,variables,n_estimators,contamination,max_samples,max_features,bootstrap,semilla,alertas_2023,alertas_2024,alertas_2025,jaccard_vs_base,jaccard_entre_semillas
+EXP-001,Sensibilidad manual,retrospectivo,contamination=0.01,4 características,200,0.01,auto,1.0,False,42,21,0,5,0.2047244094488189,
+EXP-002,Sensibilidad manual,retrospectivo,contamination=0.03,4 características,200,0.03,auto,1.0,False,42,40,8,28,0.5984251968503937,
+EXP-003,Sensibilidad manual,retrospectivo,contamination=0.05,4 características,200,0.05,auto,1.0,False,42,61,24,42,1.0,
+EXP-004,Sensibilidad manual,retrospectivo,contamination=0.07,4 características,200,0.07,auto,1.0,False,42,82,40,55,0.7175141242937854,
+EXP-005,Sensibilidad manual,retrospectivo,contamination=0.1,4 características,200,0.1,auto,1.0,False,42,108,67,78,0.5019762845849802,
+EXP-006,Sensibilidad manual,retrospectivo,n_estimators=100,4 características,100,0.05,auto,1.0,False,42,64,24,39,0.8676470588235294,
+EXP-007,Sensibilidad manual,retrospectivo,n_estimators=200,4 características,200,0.05,auto,1.0,False,42,61,24,42,1.0,
+EXP-008,Sensibilidad manual,retrospectivo,n_estimators=300,4 características,300,0.05,auto,1.0,False,42,63,25,39,0.9097744360902256,
+EXP-009,Sensibilidad manual,retrospectivo,semilla=10,4 características,200,0.05,auto,1.0,False,10,64,25,38,0.8676470588235294,
+EXP-010,Sensibilidad manual,retrospectivo,semilla=21,4 características,200,0.05,auto,1.0,False,21,67,18,42,0.8014184397163121,
+EXP-011,Sensibilidad manual,retrospectivo,semilla=42,4 características,200,0.05,auto,1.0,False,42,61,24,42,1.0,
+EXP-012,Sensibilidad manual,retrospectivo,semilla=100,4 características,200,0.05,auto,1.0,False,100,66,22,39,0.8273381294964028,
+EXP-013,Sensibilidad manual,retrospectivo,semilla=2025,4 características,200,0.05,auto,1.0,False,2025,71,20,36,0.7278911564625851,
+EXP-014,Sensibilidad manual,temporal,contamination=0.01,4 características,200,0.01,auto,1.0,False,42,12,0,8,0.11976047904191617,
+EXP-015,Sensibilidad manual,temporal,contamination=0.03,4 características,200,0.03,auto,1.0,False,42,34,24,41,0.592814371257485,
+EXP-016,Sensibilidad manual,temporal,contamination=0.05,4 características,200,0.05,auto,1.0,False,42,56,46,65,1.0,
+EXP-017,Sensibilidad manual,temporal,contamination=0.07,4 características,200,0.07,auto,1.0,False,42,78,71,87,0.7076271186440678,
+EXP-018,Sensibilidad manual,temporal,contamination=0.1,4 características,200,0.1,auto,1.0,False,42,111,117,127,0.4704225352112676,
+EXP-019,Sensibilidad manual,temporal,n_estimators=100,4 características,100,0.05,auto,1.0,False,42,56,46,63,0.8757062146892656,
+EXP-020,Sensibilidad manual,temporal,n_estimators=200,4 características,200,0.05,auto,1.0,False,42,56,46,65,1.0,
+EXP-021,Sensibilidad manual,temporal,n_estimators=300,4 características,300,0.05,auto,1.0,False,42,56,46,64,0.9473684210526315,
+EXP-022,Sensibilidad manual,temporal,semilla=10,4 características,200,0.05,auto,1.0,False,10,56,43,61,0.9011627906976745,
+EXP-023,Sensibilidad manual,temporal,semilla=21,4 características,200,0.05,auto,1.0,False,21,56,45,64,0.9080459770114943,
+EXP-024,Sensibilidad manual,temporal,semilla=42,4 características,200,0.05,auto,1.0,False,42,56,46,65,1.0,
+EXP-025,Sensibilidad manual,temporal,semilla=100,4 características,200,0.05,auto,1.0,False,100,56,44,64,0.9022988505747126,
+EXP-026,Sensibilidad manual,temporal,semilla=2025,4 características,200,0.05,auto,1.0,False,2025,56,45,64,0.8863636363636364,
+EXP-027,Ablación,retrospectivo,Versión base,"log_valor, frecuencia, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,61,24,42,1.0,0.7823908676774914
+EXP-028,Ablación,retrospectivo,Sin frecuencia,"log_valor, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,45,38,44,0.35106382978723405,0.8591347133126945
+EXP-029,Ablación,retrospectivo,Sin intervalo ni antecedente,"log_valor, frecuencia",200,0.05,auto,1.0,False,42,50,22,55,0.49411764705882355,0.8761317660328253
+EXP-030,Ablación,retrospectivo,Sin valor,"frecuencia, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,85,5,37,0.5119047619047619,0.9029484309637722
+EXP-031,Ablación,retrospectivo,Solo valor (sin variables creadas de proveedor),log_valor,200,0.05,auto,1.0,False,42,49,35,43,0.19811320754716982,0.9363737386041103
+EXP-032,Ablación,temporal,Versión base,"log_valor, frecuencia, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,56,46,65,1.0,0.8896003805876089
+EXP-033,Ablación,temporal,Sin frecuencia,"log_valor, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,56,90,92,0.4835164835164835,0.7973671142926396
+EXP-034,Ablación,temporal,Sin intervalo ni antecedente,"log_valor, frecuencia",200,0.05,auto,1.0,False,42,56,42,65,0.6923076923076923,0.8794896307105763
+EXP-035,Ablación,temporal,Sin valor,"frecuencia, log_intervalo, antecedente",200,0.05,auto,1.0,False,42,56,33,46,0.4380952380952381,0.8880477832680924
+EXP-036,Ablación,temporal,Solo valor (sin variables creadas de proveedor),log_valor,200,0.05,auto,1.0,False,42,56,58,71,0.48523206751054854,0.9556137127376191
+EXP-037,PCA,temporal,2 componentes,CP1 a CP2,200,0.05,auto,1.0,False,42,56,36,39,0.5851063829787234,0.9106346753230994
+EXP-038,PCA,temporal,3 componentes,CP1 a CP3,200,0.05,auto,1.0,False,42,56,53,63,0.547945205479452,0.8282960681041297
+EXP-039,PCA,temporal,4 componentes,CP1 a CP4,200,0.05,auto,1.0,False,42,56,65,80,0.5527426160337553,0.7862451293401358
+EXP-040,Optuna,temporal,Ensayo 1,4 características,200,0.05,256,1.0,False,42,,,,,0.8863213624950443
+EXP-041,Optuna,temporal,Ensayo 2,4 características,250,0.05,64,0.75,False,42,,,,,0.9263830673643492
+EXP-042,Optuna,temporal,Ensayo 3,4 características,500,0.05,64,0.5,False,42,,,,,0.8973581492466941
+EXP-043,Optuna,temporal,Ensayo 4,4 características,200,0.05,256,1.0,False,42,,,,,0.8863213624950443
+EXP-044,Optuna,temporal,Ensayo 5,4 características,500,0.05,64,1.0,True,42,,,,,0.8707527622256531
+EXP-045,Optuna,temporal,Ensayo 6,4 características,200,0.05,64,0.5,False,42,,,,,0.8474735174735175
+EXP-046,Optuna,temporal,Ensayo 7,4 características,500,0.05,1024,0.75,True,42,,,,,0.843340736640761
+EXP-047,Optuna,temporal,Ensayo 8,4 características,150,0.05,256,0.75,True,42,,,,,0.7734103622181483
+EXP-048,Optuna,temporal,Ensayo 9,4 características,100,0.05,256,1.0,False,42,,,,,0.7814419603795881
+EXP-049,Optuna,temporal,Ensayo 10,4 características,450,0.05,512,0.5,False,42,,,,,0.9055719857805867
+EXP-050,Optuna,temporal,Ensayo 11,4 características,300,0.05,64,0.75,False,42,,,,,0.9265227021040975
+EXP-051,Optuna,temporal,Ensayo 12,4 características,300,0.05,64,0.75,False,42,,,,,0.9265227021040975
+EXP-052,Optuna,temporal,Ensayo 13,4 características,300,0.05,128,0.75,False,42,,,,,0.887203732514787
+EXP-053,Optuna,temporal,Ensayo 14,4 características,400,0.05,64,0.75,True,42,,,,,0.8955654508093532
+EXP-054,Optuna,temporal,Ensayo 15,4 características,350,0.05,64,0.75,False,42,,,,,0.9016222716591408
+EXP-055,Optuna,temporal,Ensayo 16,4 características,150,0.05,512,0.75,False,42,,,,,0.7716338270296683
+EXP-056,Optuna,temporal,Ensayo 17,4 características,300,0.05,1024,0.75,True,42,,,,,0.825408331555065
+EXP-057,Optuna,temporal,Ensayo 18,4 características,100,0.05,128,0.5,False,42,,,,,0.7811248866126915
+EXP-058,Optuna,temporal,Ensayo 19,4 características,400,0.05,64,1.0,False,42,,,,,0.8220400268757194
+EXP-059,Optuna,temporal,Ensayo 20,4 características,250,0.05,64,0.75,True,42,,,,,0.8755344767168735
+EXP-060,Optuna,temporal,Ensayo 21,4 características,100,0.05,64,1.0,True,42,,,,,0.779264674571648
+EXP-061,Optuna,temporal,Ensayo 22,4 características,150,0.05,64,0.75,False,42,,,,,0.8334544637476892
+EXP-062,Optuna,temporal,Ensayo 23,4 características,350,0.05,256,0.75,False,42,,,,,0.7927424855267988
+EXP-063,Optuna,temporal,Ensayo 24,4 características,250,0.05,64,0.75,False,42,,,,,0.9263830673643492
+EXP-064,Optuna,temporal,Ensayo 25,4 características,250,0.05,1024,0.75,False,42,,,,,0.722242779804744
+EXP-065,Optuna,temporal,Ensayo 26,4 características,250,0.05,512,1.0,True,42,,,,,0.8657539177230648
+EXP-066,Optuna,temporal,Ensayo 27,4 características,350,0.05,64,0.5,False,42,,,,,0.8446259727219481
+EXP-067,Optuna,temporal,Ensayo 28,4 características,300,0.05,512,0.75,False,42,,,,,0.8502306353559215
+EXP-068,Optuna,temporal,Ensayo 29,4 características,300,0.05,128,0.5,True,42,,,,,0.7838204316937487
+EXP-069,Optuna,temporal,Ensayo 30,4 características,300,0.05,64,0.75,False,42,,,,,0.9265227021040975
+EXP-070,Optuna,temporal,Ensayo 31,4 características,450,0.05,1024,0.75,False,42,,,,,0.8195040780115408
+EXP-071,Optuna,temporal,Ensayo 32,4 características,300,0.05,64,0.75,False,42,,,,,0.9265227021040975
+EXP-072,Optuna,temporal,Ensayo 33,4 características,300,0.05,64,0.75,False,42,,,,,0.9265227021040975
+EXP-073,Optuna,temporal,Ensayo 34,4 características,300,0.05,1024,0.5,False,42,,,,,0.8417219813946927
+EXP-074,Optuna,temporal,Ensayo 35,4 características,400,0.05,64,0.75,False,42,,,,,0.9370499419279905
+EXP-075,Optuna,temporal,Ensayo 36,4 características,500,0.05,64,0.75,False,42,,,,,0.9174709639953542
+EXP-076,Optuna,temporal,Ensayo 37,4 características,200,0.05,64,1.0,False,42,,,,,0.8150320876438389
+EXP-077,Optuna,temporal,Ensayo 38,4 características,400,0.05,512,0.75,False,42,,,,,0.8855592596026611
+EXP-078,Optuna,temporal,Ensayo 39,4 características,450,0.05,64,0.75,False,42,,,,,0.9050710798938253
+EXP-079,Optuna,temporal,Ensayo 40,4 características,400,0.05,64,0.75,False,42,,,,,0.9370499419279905
+EXP-080,Optuna,temporal,"Mejor ensayo, evaluado también en 2025",4 características,400,0.05,64,0.75,False,42,56,38,44,0.5099009900990099,0.9362499254439667

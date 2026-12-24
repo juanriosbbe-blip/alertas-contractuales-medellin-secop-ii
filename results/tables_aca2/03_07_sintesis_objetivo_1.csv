@@ -1,0 +1,26 @@
+﻿numeral,dimension,indicador,resultado,unidad,aporte_metodologico
+3.1,Caracterización general,Contratos registrados,2837,Contratos,Universo contractual de referencia
+3.1,Caracterización general,Contratos aptos para análisis monetario,2734,Contratos,Base para los análisis monetarios posteriores
+3.1,Caracterización general,Cobertura contractual de la base monetaria,96.36940430031724,%,Representatividad descriptiva de la base depurada
+3.1,Caracterización general,Valor contractual registrado,4183120223597.4805,COP,Referencia financiera del universo contractual
+3.1,Caracterización general,Valor contractual analizado,4183120223456.4805,COP,Base monetaria para los indicadores posteriores
+3.2,Distribución temporal,Año con mayor número de contratos,2023,Año,Contextualización temporal de la contratación
+3.2,Distribución temporal,Contratos del año con mayor actividad,1193,Contratos,Identificación de diferencias interanuales
+3.2,Distribución temporal,Año con mayor valor contractual,2025,Año,Diferenciación entre volumen y valor contractual
+3.3,Modalidad contractual,Modalidad predominante,Contratación directa,Modalidad,Justificación de la segmentación por modalidad
+3.3,Modalidad contractual,Participación de la modalidad predominante,92.7,%,Identificación de diferencias entre modalidades
+3.4,Categoría contractual,Categorías identificadas,19,Categorías,Reconocimiento de la heterogeneidad contractual
+3.4,Categoría contractual,Categoría predominante,Prestación de servicios,Categoría,Justificación de comparaciones por categoría
+3.4,Categoría contractual,Participación de la categoría predominante,89.25,%,Identificación de la estructura contractual
+3.5,Distribución monetaria,Mediana del valor contractual,68051791.5,COP,Medida de tendencia central robusta
+3.5,Distribución monetaria,Media del valor contractual,1530036658.1772058,COP,Comparación frente a la mediana
+3.5,Distribución monetaria,Coeficiente de variación,1013.5977310920007,%,Evidencia de elevada dispersión monetaria
+3.5,Distribución monetaria,Asimetría original,27.350959349235602,Coeficiente,Justificación de transformaciones monetarias
+3.5,Distribución monetaria,Asimetría después de log1p,0.9374461403875944,Coeficiente,Evaluación descriptiva de la transformación
+3.5,Distribución monetaria,Reducción de la asimetría,96.57252921764956,%,Insumo para la ingeniería de características
+3.6,Participación de proveedores,Claves analíticas de proveedores,1371,Proveedores,Base para el análisis de concentración
+3.6,Participación de proveedores,Proveedores con un contrato,748,Proveedores,Caracterización de la frecuencia contractual
+3.6,Participación de proveedores,Proveedores con varios contratos,623,Proveedores,Insumo para el análisis de recurrencia
+3.6,Participación de proveedores,Proveedores presentes en un solo año,1024,Proveedores,Caracterización de la continuidad temporal
+3.6,Participación de proveedores,Proveedores presentes en los tres años,155,Proveedores,Caracterización de la permanencia contractual
+3.6,Participación de proveedores,Segmentos monetarios observados,47,Segmentos,Insumo para evaluar comparabilidad y concentración

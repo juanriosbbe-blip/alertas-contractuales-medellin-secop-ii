@@ -1,0 +1,184 @@
+/// CR1 y HHI por segmento monetario (47).
+table Concentracion
+	lineageTag: 8fffa657-a33a-5e02-ade3-f4871d73d613
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 191595ca-f017-5b82-91a6-86578aaf4953
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: 5bd63113-f3d5-5f62-98e2-39f46c9aaf50
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column categoria
+		dataType: string
+		lineageTag: f40c6d5b-4884-5042-a366-d88f1834f339
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = User
+
+	column proveedores
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0b897b32-ab1f-5f1f-aaac-0ffb7e7ef12b
+		summarizeBy: none
+		sourceColumn: proveedores
+
+		annotation SummarizationSetBy = User
+
+	column contratos
+		dataType: int64
+		formatString: #,0
+		lineageTag: 7f86c5e8-655c-524b-af76-9967e9136a42
+		summarizeBy: none
+		sourceColumn: contratos
+
+		annotation SummarizationSetBy = User
+
+	column valor_total
+		dataType: double
+		formatString: \$#,0
+		lineageTag: a6da99c8-a9c7-5fb8-9091-f75c3ed08a2a
+		summarizeBy: none
+		sourceColumn: valor_total
+
+		annotation SummarizationSetBy = User
+
+	column CR1_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4843aab2-818a-574e-ae26-279d3852acea
+		summarizeBy: none
+		sourceColumn: CR1_pct
+
+		annotation SummarizationSetBy = User
+
+	column HHI_10000
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3c870ebd-4515-5685-867c-858fea1c059d
+		summarizeBy: none
+		sourceColumn: HHI_10000
+
+		annotation SummarizationSetBy = User
+
+	column clasificacion_60
+		dataType: string
+		lineageTag: 8333ad81-505d-5e1a-9c6f-f391453f1782
+		summarizeBy: none
+		sourceColumn: clasificacion_60
+
+		annotation SummarizationSetBy = User
+
+	column elegible_concentracion
+		dataType: boolean
+		lineageTag: 3b70672c-d032-5fd5-aabb-4a9f7244db6b
+		summarizeBy: none
+		sourceColumn: elegible_concentracion
+
+		annotation SummarizationSetBy = User
+
+	column anio_anterior
+		dataType: double
+		formatString: 0
+		lineageTag: 90b7b4a6-2213-561f-9a4e-af8bd159a854
+		summarizeBy: none
+		sourceColumn: anio_anterior
+
+		annotation SummarizationSetBy = User
+
+	column comparacion_valida
+		dataType: boolean
+		lineageTag: bfc60dcf-2cb8-5692-bf36-d752e9ea96a2
+		summarizeBy: none
+		sourceColumn: comparacion_valida
+
+		annotation SummarizationSetBy = User
+
+	column variacion_contratos_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 678b14bb-65c4-50c4-90af-73fd86fe1b1d
+		summarizeBy: none
+		sourceColumn: variacion_contratos_pct
+
+		annotation SummarizationSetBy = User
+
+	column variacion_proveedores_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 92f7bbc4-afba-5a9e-8b38-179f8a16c62a
+		summarizeBy: none
+		sourceColumn: variacion_proveedores_pct
+
+		annotation SummarizationSetBy = User
+
+	column variacion_CR1_pp
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8fff75f4-7082-569d-abd9-388b01437928
+		summarizeBy: none
+		sourceColumn: variacion_CR1_pp
+
+		annotation SummarizationSetBy = User
+
+	column variacion_HHI
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2ddb39e4-7322-54f7-9867-db7260a5bcb1
+		summarizeBy: none
+		sourceColumn: variacion_HHI
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: 9eaf5b62-e572-5954-888c-67f8fa4e3b59
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	partition Concentracion = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "indicadores_concentracion.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"categoria", type text},
+						{"proveedores", Int64.Type},
+						{"contratos", Int64.Type},
+						{"valor_total", type number},
+						{"CR1_pct", type number},
+						{"HHI_10000", type number},
+						{"clasificacion_60", type text},
+						{"elegible_concentracion", type logical},
+						{"anio_anterior", type number},
+						{"comparacion_valida", type logical},
+						{"variacion_contratos_pct", type number},
+						{"variacion_proveedores_pct", type number},
+						{"variacion_CR1_pp", type number},
+						{"variacion_HHI", type number},
+						{"id_segmento", type text}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

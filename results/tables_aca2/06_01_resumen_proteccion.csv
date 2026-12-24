@@ -1,0 +1,11 @@
+﻿indicador,resultado
+Contratos en la base original,2734
+Contratos en la base seudonimizada,2734
+Claves analíticas originales,1371
+Identificadores SHA-256 únicos,1371
+Códigos visuales únicos,1371
+Colisiones observadas SHA-256,0
+Colisiones observadas códigos visuales,0
+Longitud identificador SHA-256,64
+Longitud código visual,12
+Variables seleccionadas para visualización,7

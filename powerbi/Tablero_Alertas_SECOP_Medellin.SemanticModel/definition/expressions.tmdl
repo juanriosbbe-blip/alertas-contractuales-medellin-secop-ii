@@ -1,0 +1,6 @@
+/// Carpeta con los 15 CSV. Si mueve la entrega, cambie esta ruta en Transformar datos > Administrar parámetros.
+expression RutaDatos = "C:\alertas-contractuales-medellin-secop-ii\powerbi\01_Bases_de_datos\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 2ac53b2f-f34d-5939-b57e-4b98757fe5c9
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,19 @@
+﻿control,cumple,resultado
+Archivo de respaldo existente,True,Conforme
+Recuperación satisfactoria del respaldo,True,Conforme
+Ocho componentes recuperados,True,Conforme
+Correspondencia de componentes,True,Conforme
+Base general recuperada,True,Conforme
+Base depurada recuperada,True,Conforme
+Base monetaria recuperada,True,Conforme
+Exclusiones recuperadas,True,Conforme
+Integridad de la base monetaria,True,Conforme
+Indicadores de concentración recuperados,True,Conforme
+Alertas de Isolation Forest recuperadas,True,Conforme
+Pares de recurrencia recuperados,True,Conforme
+Contratos con recurrencia recuperados,True,Conforme
+Alertas integradas recuperadas,True,Conforme
+Tablas de Power BI recuperadas,True,Conforme
+Predicciones temporales conservadas,True,Conforme
+Hash SHA-256 generado,True,Conforme
+Respaldo original conservado,True,Conforme

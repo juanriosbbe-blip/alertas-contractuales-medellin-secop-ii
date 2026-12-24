@@ -1,0 +1,17 @@
+{
+    "codigo_entidad": "700221021",
+    "nit_referencia": "890905211",
+    "fecha_inicio": "2023-01-01T00:00:00",
+    "fecha_fin_exclusiva": "2026-01-01T00:00:00",
+    "modalidades": [
+        "Contratación directa",
+        "Mínima cuantía",
+        "Selección Abreviada de Menor Cuantía"
+    ],
+    "api_procesos": "https://www.datos.gov.co/resource/p6dx-8zbt.json",
+    "api_contratos": "https://www.datos.gov.co/resource/jbjy-vk9h.json",
+    "filtro_procesos": "codigo_entidad = '700221021' AND fecha_de_publicacion_del >= '2023-01-01T00:00:00' AND fecha_de_publicacion_del < '2026-01-01T00:00:00' AND modalidad_de_contratacion IN ('Contratación directa', 'Mínima cuantía', 'Selección Abreviada de Menor Cuantía')",
+    "filtro_contratos": "codigo_entidad = '700221021' AND fecha_de_firma >= '2023-01-01T00:00:00' AND fecha_de_firma < '2026-01-01T00:00:00' AND modalidad_de_contratacion IN ('Contratación directa', 'Mínima cuantía', 'Selección Abreviada de Menor Cuantía')",
+    "limite_paginacion": 1000,
+    "tiempo_espera": 90
+}

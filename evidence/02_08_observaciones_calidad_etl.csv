@@ -1,0 +1,8 @@
+﻿dimension,observacion,contratos_afectados,tratamiento
+Integración,Contratos sin coincidencia con procesos,24,Conservados en la base general
+Integración,Contratos con vinculación ambigua,75,Vinculación documentada sin duplicar contratos
+Fechas,Fechas de inicio nulas o inválidas,5,Considerar en análisis temporales
+Fechas,Fecha de inicio anterior a la firma,1,Inconsistencia cronológica documentada
+Objetos contractuales,Objetos con menos de 30 caracteres,3,Considerar en análisis textual
+Proveedores,Contratos con identificación pendiente,1,Clave provisional individual por contrato
+Valores contractuales,Registros excluidos del análisis monetario,103,Conservados en matriz de exclusiones

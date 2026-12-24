@@ -1,0 +1,5 @@
+﻿metodo,tecnica,unidad_analisis,alcance,resultado,patron_identificado,aporte
+Concentración contractual,"CR1, CR5 e HHI",Segmento contractual,47 segmentos monetarios,3 señales históricas conservadas,Cambios en la concentración de recursos,Contextualización de la distribución contractual entre proveedores
+Isolation Forest,Aprendizaje automático no supervisado,Contrato individual,2528 contratos,127 contratos con alertas,Combinaciones atípicas de características,Identificación de contratos con comportamientos estadísticos atípicos
+Recurrencia contractual,TF-IDF y similitud del coseno,Par de contratos,2734 contratos en la base de análisis,45 pares y 90 contratos únicos,Similitud textual y proximidad temporal,Identificación de posibles patrones de recurrencia contractual
+Integración de alertas,Unión e intersección de conjuntos,Contrato individual único,2528 contratos,190 contratos con alertas,Coincidencias y aportes exclusivos,Ampliación de la cobertura de revisión documental sin duplicidades

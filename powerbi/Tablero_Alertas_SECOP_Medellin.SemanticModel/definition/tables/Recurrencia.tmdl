@@ -1,0 +1,271 @@
+/// Pares de contratos recurrentes (45). Granularidad: par.
+table Recurrencia
+	lineageTag: cdf43091-917a-5a1d-abd9-477737357028
+
+	column id_alerta
+		dataType: string
+		lineageTag: 82ee1539-8248-5660-9f29-1a072fa5a925
+		summarizeBy: none
+		sourceColumn: id_alerta
+
+		annotation SummarizationSetBy = User
+
+	column contrato_1
+		dataType: string
+		lineageTag: bf7cf65d-a476-58bc-a2e9-67e0ce4b1ec5
+		summarizeBy: none
+		sourceColumn: contrato_1
+
+		annotation SummarizationSetBy = User
+
+	column contrato_2
+		dataType: string
+		lineageTag: aeaea4ec-4c56-5a32-8ec7-55676a60b4c7
+		summarizeBy: none
+		sourceColumn: contrato_2
+
+		annotation SummarizationSetBy = User
+
+	column proceso_de_compra_1
+		dataType: string
+		lineageTag: b30a92e9-64a5-546a-a830-c08ef537d0fe
+		summarizeBy: none
+		sourceColumn: proceso_de_compra_1
+
+		annotation SummarizationSetBy = User
+
+	column proceso_de_compra_2
+		dataType: string
+		lineageTag: 6ad7e880-20ae-5de5-949c-1fc8b613bc64
+		summarizeBy: none
+		sourceColumn: proceso_de_compra_2
+
+		annotation SummarizationSetBy = User
+
+	column referencia_del_contrato_1
+		dataType: string
+		lineageTag: 70f49738-45da-5475-b420-b87317c56e22
+		summarizeBy: none
+		sourceColumn: referencia_del_contrato_1
+
+		annotation SummarizationSetBy = User
+
+	column referencia_del_contrato_2
+		dataType: string
+		lineageTag: 5bb0768c-2e0a-589b-ae5d-d9f64cf7e056
+		summarizeBy: none
+		sourceColumn: referencia_del_contrato_2
+
+		annotation SummarizationSetBy = User
+
+	column dias_diferencia
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8a8a74fe-4e67-5241-aa87-3890ea5010ec
+		summarizeBy: none
+		sourceColumn: dias_diferencia
+
+		annotation SummarizationSetBy = User
+
+	column similitud
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ffe2f860-1cdd-548d-b38a-1252b38d5348
+		summarizeBy: none
+		sourceColumn: similitud
+
+		annotation SummarizationSetBy = User
+
+	column valor_1
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 902b3ea0-fa21-5f8c-95e1-fd960f4f111b
+		summarizeBy: none
+		sourceColumn: valor_1
+
+		annotation SummarizationSetBy = User
+
+	column valor_2
+		dataType: double
+		formatString: \$#,0
+		lineageTag: dc2ae58d-634e-5ad1-9014-bd04df2a3c3a
+		summarizeBy: none
+		sourceColumn: valor_2
+
+		annotation SummarizationSetBy = User
+
+	column clasificacion_contextual_81
+		dataType: string
+		lineageTag: 0519cd74-7ef7-5ad8-8b0c-4dcc746da38b
+		summarizeBy: none
+		sourceColumn: clasificacion_contextual_81
+
+		annotation SummarizationSetBy = User
+
+	column objeto_identico_81
+		dataType: boolean
+		lineageTag: a83c0b99-bd6e-5cc1-b560-f8356cb98e58
+		summarizeBy: none
+		sourceColumn: objeto_identico_81
+
+		annotation SummarizationSetBy = User
+
+	column diferencias_detectadas_81
+		dataType: int64
+		formatString: #,0
+		lineageTag: b8fcb0f9-7ce4-5790-934a-d965cd96f431
+		summarizeBy: none
+		sourceColumn: diferencias_detectadas_81
+
+		annotation SummarizationSetBy = User
+
+	column prioridad_revision_82
+		dataType: string
+		lineageTag: 917363c3-0544-5b11-9d38-495d0b1a6575
+		summarizeBy: none
+		sourceColumn: prioridad_revision_82
+
+		annotation SummarizationSetBy = User
+
+	column explicacion_82
+		dataType: string
+		lineageTag: 5be7c904-bb0c-52f3-929d-0a7e7890b5af
+		summarizeBy: none
+		sourceColumn: explicacion_82
+
+		annotation SummarizationSetBy = User
+
+	column id_proveedor
+		dataType: string
+		lineageTag: 193da9fc-19f9-5a91-8d4c-b02ce78bfa27
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: bbe7a99b-d9f7-52e2-87c3-e2c8abf24a31
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: b321ce1a-82fb-5740-9e22-dfcb633ed217
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column categoria_contrato_1
+		dataType: string
+		lineageTag: 2f6bbacb-e014-5667-86cb-38ac16b3d8dc
+		summarizeBy: none
+		sourceColumn: categoria_contrato_1
+
+		annotation SummarizationSetBy = User
+
+	column categoria_contrato_2
+		dataType: string
+		lineageTag: e6275b4a-b184-56b9-86cf-7a5849f272cd
+		summarizeBy: none
+		sourceColumn: categoria_contrato_2
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento_1
+		dataType: string
+		lineageTag: 04b96fee-4a5b-5d56-bde3-22a406110f0d
+		summarizeBy: none
+		sourceColumn: id_segmento_1
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento_2
+		dataType: string
+		lineageTag: 087bb096-8891-5982-8ca5-75e7d34cacea
+		summarizeBy: none
+		sourceColumn: id_segmento_2
+
+		annotation SummarizationSetBy = User
+
+	column cumple_reglas_recurrencia
+		dataType: boolean
+		lineageTag: 56451f60-e9a6-5ba5-949f-3a0c3bf8059d
+		summarizeBy: none
+		sourceColumn: cumple_reglas_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column cumple_trazabilidad
+		dataType: boolean
+		lineageTag: b0aa3245-2e9c-504b-9422-f83a5912d92f
+		summarizeBy: none
+		sourceColumn: cumple_trazabilidad
+
+		annotation SummarizationSetBy = User
+
+	column valor_total_par
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 7c017c80-b260-5c58-889c-bb15adc86cda
+		summarizeBy: none
+		sourceColumn: valor_total_par
+
+		annotation SummarizationSetBy = User
+
+	column similitud_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b72d45e0-cda0-5259-9199-eb791062d53d
+		summarizeBy: none
+		sourceColumn: similitud_pct
+
+		annotation SummarizationSetBy = User
+
+	partition Recurrencia = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "detalle_recurrencia_powerbi.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_alerta", type text},
+						{"contrato_1", type text},
+						{"contrato_2", type text},
+						{"proceso_de_compra_1", type text},
+						{"proceso_de_compra_2", type text},
+						{"referencia_del_contrato_1", type text},
+						{"referencia_del_contrato_2", type text},
+						{"dias_diferencia", Int64.Type},
+						{"similitud", type number},
+						{"valor_1", type number},
+						{"valor_2", type number},
+						{"clasificacion_contextual_81", type text},
+						{"objeto_identico_81", type logical},
+						{"diferencias_detectadas_81", Int64.Type},
+						{"prioridad_revision_82", type text},
+						{"explicacion_82", type text},
+						{"id_proveedor", type text},
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"categoria_contrato_1", type text},
+						{"categoria_contrato_2", type text},
+						{"id_segmento_1", type text},
+						{"id_segmento_2", type text},
+						{"cumple_reglas_recurrencia", type logical},
+						{"cumple_trazabilidad", type logical},
+						{"valor_total_par", type number},
+						{"similitud_pct", type number}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

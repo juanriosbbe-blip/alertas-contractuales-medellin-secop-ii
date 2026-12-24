@@ -1,0 +1,11 @@
+﻿indicador,resultado
+Contratos exclusivos de Isolation Forest,100.0
+Contratos exclusivos de recurrencia,63.0
+Contratos coincidentes,27.0
+Contratos únicos identificados,190.0
+Participación exclusiva de IF (%),52.63157894736842
+Participación exclusiva de recurrencia (%),33.1578947368421
+Participación coincidente (%),14.210526315789473
+Índice de Jaccard entre métodos,0.14210526315789473
+Incremento frente a utilizar solo IF (%),49.60629921259843
+Incremento frente a utilizar solo recurrencia (%),111.11111111111111

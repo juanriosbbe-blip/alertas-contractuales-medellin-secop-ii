@@ -1,0 +1,12 @@
+﻿indicador,resultado_original,resultado_actual,diferencia
+Contratos evaluados,2528,2528,0
+Alertas Isolation Forest,127,127,0
+Contratos con recurrencia,90,90,0
+Solo Isolation Forest,100,100,0
+Solo recurrencia,63,63,0
+Ambos métodos,27,27,0
+Contratos únicos con alertas,190,190,0
+Contratos sin alertas,2338,2338,0
+Pares de recurrencia,45,45,0
+Señales de concentración,3,3,0
+Registros del catálogo,48,48,0

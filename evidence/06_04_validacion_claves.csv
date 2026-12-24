@@ -1,0 +1,15 @@
+﻿relacion,tabla_origen,campo_origen,tabla_destino,campo_destino,tablas_existentes,campos_existentes,registros_origen,registros_destino,nulos_origen,nulos_destino,duplicados_origen,duplicados_destino,claves_sin_correspondencia,registros_huerfanos,cardinalidad_observada,cardinalidad_propuesta,direccion_filtro,estado_propuesto,integridad_referencial
+1,dim_segmento,id_segmento,base_contractual_powerbi,id_segmento,True,True,50,2744,0,0,0,2694,0,0,1:*,1:*,Única,Activa,True
+2,dim_segmento,id_segmento,alertas_integradas_powerbi,id_segmento,True,True,50,2528,0,0,0,2506,0,0,1:*,1:*,Única,Activa,True
+3,dim_segmento,id_segmento,indicadores_concentracion,id_segmento,True,True,50,47,0,0,0,0,0,0,1:1,1:*,Única,Activa,True
+4,dim_segmento,id_segmento,participacion_proveedores,id_segmento,True,True,50,1918,0,0,0,1871,0,0,1:*,1:*,Única,Activa,True
+5,dim_segmento,id_segmento,detalle_concentracion_powerbi,id_segmento,True,True,50,3,0,0,0,0,0,0,1:1,1:*,Única,Activa,True
+6,dim_segmento,id_segmento,puente_recurrencia_contratos,id_segmento,True,True,50,90,0,0,0,87,0,0,1:*,1:*,Única,Activa,True
+7,dim_proveedor,id_proveedor,base_contractual_powerbi,id_proveedor,True,True,1377,2744,0,0,0,1367,0,0,1:*,1:*,Única,Activa,True
+8,dim_proveedor,id_proveedor,alertas_integradas_powerbi,id_proveedor,True,True,1377,2528,0,0,0,1294,0,0,1:*,1:*,Única,Activa,True
+9,dim_proveedor,id_proveedor,participacion_proveedores,id_proveedor,True,True,1377,1918,0,0,0,547,0,0,1:*,1:*,Única,Activa,True
+10,dim_proveedor,id_proveedor,detalle_recurrencia_powerbi,id_proveedor,True,True,1377,45,0,0,0,27,0,0,1:*,1:*,Única,Activa,True
+11,dim_proveedor,id_proveedor,puente_recurrencia_contratos,id_proveedor,True,True,1377,90,0,0,0,72,0,0,1:*,1:*,Única,Activa,True
+12,dim_calendario,fecha,base_contractual_powerbi,fecha_de_firma,True,True,1096,2744,0,0,0,2142,0,0,1:*,1:*,Única,Activa,True
+13,dim_calendario,fecha,puente_recurrencia_contratos,fecha_de_firma,True,True,1096,90,0,0,0,67,0,0,1:*,1:*,Única,Activa,True
+14,detalle_recurrencia_powerbi,id_alerta,puente_recurrencia_contratos,id_alerta,True,True,45,90,0,0,0,45,0,0,1:*,1:*,Única,Inactiva,True

@@ -1,0 +1,7 @@
+﻿pendiente,tratamiento,estado
+Correspondencia con variables metodológicas,Contrastar las 14 variables metodológicas con los campos originales y derivados.,Pendiente de revisión documental
+Documentación del catálogo de alertas,Revisar 45 valores nulos en fuente y 45 en tratamiento_recomendado.,Pendiente de revisión documental
+Indicadores de evaluación,Revisar los seis valores pendientes de la tabla evaluacion_alertas.,Pendiente de revisión documental
+Pipeline temporal complementario,Documentar sus resultados sin sustituir las 127 alertas históricas de Isolation Forest.,Pendiente de integración documental
+Implementación efectiva en Power BI,"Verificar relaciones, filtros, medidas DAX y captura definitiva del modelo relacional.",Pendiente de implementación
+Protección y acceso a los archivos,Revisar permisos de acceso y posibles contenidos textuales identificables.,Pendiente de verificación

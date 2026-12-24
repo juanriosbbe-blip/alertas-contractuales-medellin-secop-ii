@@ -1,0 +1,450 @@
+/// Escenarios de evaluación de Isolation Forest (55).
+table EvalIF
+	lineageTag: dface3b0-7805-5187-8fee-f0ab98aa514d
+
+	column id_evaluacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 988b3472-f272-5a20-917e-d205bebf500e
+		summarizeBy: none
+		sourceColumn: id_evaluacion
+
+		annotation SummarizationSetBy = User
+
+	column componente
+		dataType: string
+		lineageTag: f473d4ef-98e3-52f9-962e-426e5c0aacf8
+		summarizeBy: none
+		sourceColumn: componente
+
+		annotation SummarizationSetBy = User
+
+	column modelo
+		dataType: string
+		lineageTag: 1491f9a2-fd8d-5b5e-adfc-96e4d67878e7
+		summarizeBy: none
+		sourceColumn: modelo
+
+		annotation SummarizationSetBy = User
+
+	column tipo_validacion
+		dataType: string
+		lineageTag: df72871c-2228-5221-bb37-c17a012350fe
+		summarizeBy: none
+		sourceColumn: tipo_validacion
+
+		annotation SummarizationSetBy = User
+
+	column version_evaluacion
+		dataType: string
+		lineageTag: 1477aad2-0465-53b0-8b9c-35c91ec6c909
+		summarizeBy: none
+		sourceColumn: version_evaluacion
+
+		annotation SummarizationSetBy = User
+
+	column contaminacion
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c8de9974-9b00-54de-8848-754fbb9bf6c2
+		summarizeBy: none
+		sourceColumn: contaminacion
+
+		annotation SummarizationSetBy = User
+
+	column contaminacion_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1142de72-9bd6-5cb8-ad33-a31e70481e03
+		summarizeBy: none
+		sourceColumn: contaminacion_pct
+
+		annotation SummarizationSetBy = User
+
+	column contratos_analizados
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0d308501-f35c-5122-a667-78a64ac5f126
+		summarizeBy: none
+		sourceColumn: contratos_analizados
+
+		annotation SummarizationSetBy = User
+
+	column contratos_atipicos
+		dataType: double
+		formatString: 0
+		lineageTag: 47d670d5-898e-5179-94d8-175ef311ddd9
+		summarizeBy: none
+		sourceColumn: contratos_atipicos
+
+		annotation SummarizationSetBy = User
+
+	column contratos_no_atipicos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ed03cf1f-bf3d-5d61-9205-07820c002284
+		summarizeBy: none
+		sourceColumn: contratos_no_atipicos
+
+		annotation SummarizationSetBy = User
+
+	column porcentaje_atipicos
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 93a1c9a7-6b97-579f-af8a-492b8c1c5b42
+		summarizeBy: none
+		sourceColumn: porcentaje_atipicos
+
+		annotation SummarizationSetBy = User
+
+	column umbral_anomalia
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 03a58027-fb11-56cc-9c8b-197d82321588
+		summarizeBy: none
+		sourceColumn: umbral_anomalia
+
+		annotation SummarizationSetBy = User
+
+	column n_estimators
+		dataType: double
+		formatString: #,0.00
+		lineageTag: e015466f-5229-593e-8a02-7f4cf808f395
+		summarizeBy: none
+		sourceColumn: n_estimators
+
+		annotation SummarizationSetBy = User
+
+	column random_state
+		dataType: double
+		formatString: 0
+		lineageTag: a06b2687-b976-54d6-9e31-0a41c78545de
+		summarizeBy: none
+		sourceColumn: random_state
+
+		annotation SummarizationSetBy = User
+
+	column contaminacion_a_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3fe1925c-39c7-5119-9e1a-a4564266e675
+		summarizeBy: none
+		sourceColumn: contaminacion_a_pct
+
+		annotation SummarizationSetBy = User
+
+	column contaminacion_b_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 65a8c84d-bf94-58c3-896c-406f2c359904
+		summarizeBy: none
+		sourceColumn: contaminacion_b_pct
+
+		annotation SummarizationSetBy = User
+
+	column alertas_a
+		dataType: double
+		formatString: #,0.00
+		lineageTag: ceaf68b3-4bb2-5ead-a8cf-7e2663a1192d
+		summarizeBy: none
+		sourceColumn: alertas_a
+
+		annotation SummarizationSetBy = User
+
+	column alertas_b
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 443869c4-d1b1-5542-9e90-c040a6ce73b2
+		summarizeBy: none
+		sourceColumn: alertas_b
+
+		annotation SummarizationSetBy = User
+
+	column alertas_comunes
+		dataType: double
+		formatString: 0
+		lineageTag: 053e19c9-03f4-5406-a948-3bd9a6ae4977
+		summarizeBy: none
+		sourceColumn: alertas_comunes
+
+		annotation SummarizationSetBy = User
+
+	column alertas_union
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 53fa21be-0b11-5abe-9b85-3958e4f65705
+		summarizeBy: none
+		sourceColumn: alertas_union
+
+		annotation SummarizationSetBy = User
+
+	column solo_a
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 69d50b16-3b6a-5485-833e-3c209d1577aa
+		summarizeBy: none
+		sourceColumn: solo_a
+
+		annotation SummarizationSetBy = User
+
+	column solo_b
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d1750452-ef93-5a0b-835e-1c2ed58c8c4a
+		summarizeBy: none
+		sourceColumn: solo_b
+
+		annotation SummarizationSetBy = User
+
+	column jaccard
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 4a4a9cff-21b2-554e-8c0c-b1e89cad5eb8
+		summarizeBy: none
+		sourceColumn: jaccard
+
+		annotation SummarizationSetBy = User
+
+	column jaccard_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6d2d17ba-b140-5e31-b069-f9f6b3a457ef
+		summarizeBy: none
+		sourceColumn: jaccard_pct
+
+		annotation SummarizationSetBy = User
+
+	column retencion_alertas_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b1aeb9f5-a46a-502a-b48c-c0412678cae1
+		summarizeBy: none
+		sourceColumn: retencion_alertas_pct
+
+		annotation SummarizationSetBy = User
+
+	column subconjunto_confirmado
+		dataType: boolean
+		lineageTag: fbe09fbc-4b70-59ba-87e8-688ac0aea572
+		summarizeBy: none
+		sourceColumn: subconjunto_confirmado
+
+		annotation SummarizationSetBy = User
+
+	column semilla_a
+		dataType: double
+		formatString: 0
+		lineageTag: d781e10b-29ed-5673-b5da-77a335bee7fc
+		summarizeBy: none
+		sourceColumn: semilla_a
+
+		annotation SummarizationSetBy = User
+
+	column semilla_b
+		dataType: double
+		formatString: 0
+		lineageTag: fc3ff851-6e73-5169-9f5d-050e5c1bbf61
+		summarizeBy: none
+		sourceColumn: semilla_b
+
+		annotation SummarizationSetBy = User
+
+	column escenario
+		dataType: string
+		lineageTag: ff106e64-fbbd-5739-8391-0f24e50f5e5d
+		summarizeBy: none
+		sourceColumn: escenario
+
+		annotation SummarizationSetBy = User
+
+	column variable_excluida
+		dataType: string
+		lineageTag: b6ff44d5-074b-5b33-956c-0beead2f4bc4
+		summarizeBy: none
+		sourceColumn: variable_excluida
+
+		annotation SummarizationSetBy = User
+
+	column numero_variables
+		dataType: double
+		formatString: #,0.00
+		lineageTag: acd4dcb1-af22-54aa-9a22-33853fb7eed1
+		summarizeBy: none
+		sourceColumn: numero_variables
+
+		annotation SummarizationSetBy = User
+
+	column alertas_perdidas
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1c8ebda9-8e35-52fe-8a23-a10c85a78e58
+		summarizeBy: none
+		sourceColumn: alertas_perdidas
+
+		annotation SummarizationSetBy = User
+
+	column alertas_nuevas
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 2c538282-2cb2-5416-af03-50d2e4e667f5
+		summarizeBy: none
+		sourceColumn: alertas_nuevas
+
+		annotation SummarizationSetBy = User
+
+	column modelo_a
+		dataType: string
+		lineageTag: 85999ba7-0ee4-502c-8e5d-bfbd55913a13
+		summarizeBy: none
+		sourceColumn: modelo_a
+
+		annotation SummarizationSetBy = User
+
+	column modelo_b
+		dataType: string
+		lineageTag: 2c170747-54fd-5cd0-8cf2-87a9e3d2b7e8
+		summarizeBy: none
+		sourceColumn: modelo_b
+
+		annotation SummarizationSetBy = User
+
+	column numero_semillas
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d394f380-3801-51ea-be67-6214ccb6662c
+		summarizeBy: none
+		sourceColumn: numero_semillas
+
+		annotation SummarizationSetBy = User
+
+	column jaccard_promedio_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3abb30c7-c67a-51b4-aaf4-ac68ce40f452
+		summarizeBy: none
+		sourceColumn: jaccard_promedio_pct
+
+		annotation SummarizationSetBy = User
+
+	column jaccard_minimo_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 9844b7e2-3186-5dab-9a33-c5d77f8702ed
+		summarizeBy: none
+		sourceColumn: jaccard_minimo_pct
+
+		annotation SummarizationSetBy = User
+
+	column jaccard_maximo_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 3619588f-287e-512a-9aff-7975b0570061
+		summarizeBy: none
+		sourceColumn: jaccard_maximo_pct
+
+		annotation SummarizationSetBy = User
+
+	column alertas_persistentes
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c47c08f6-ee1e-5a88-8f43-137c8e716bd9
+		summarizeBy: none
+		sourceColumn: alertas_persistentes
+
+		annotation SummarizationSetBy = User
+
+	column union_alertas_semillas
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b9c05db3-2ffe-5fe7-b625-847da8f9b9e7
+		summarizeBy: none
+		sourceColumn: union_alertas_semillas
+
+		annotation SummarizationSetBy = User
+
+	column persistencia_referencia_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c25a02a4-64e6-5a85-974b-56941b32ca00
+		summarizeBy: none
+		sourceColumn: persistencia_referencia_pct
+
+		annotation SummarizationSetBy = User
+
+	column persistencia_union_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b08e233b-cf5c-5595-ae7b-363237dcde8b
+		summarizeBy: none
+		sourceColumn: persistencia_union_pct
+
+		annotation SummarizationSetBy = User
+
+	column reproducibilidad
+		dataType: boolean
+		lineageTag: 8c97e58e-0dd9-511b-88e5-d075bd026bd5
+		summarizeBy: none
+		sourceColumn: reproducibilidad
+
+		annotation SummarizationSetBy = User
+
+	partition EvalIF = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "evaluacion_isolation_forest.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_evaluacion", Int64.Type},
+						{"componente", type text},
+						{"modelo", type text},
+						{"tipo_validacion", type text},
+						{"version_evaluacion", type text},
+						{"contaminacion", type number},
+						{"contaminacion_pct", type number},
+						{"contratos_analizados", type number},
+						{"contratos_atipicos", type number},
+						{"contratos_no_atipicos", type number},
+						{"porcentaje_atipicos", type number},
+						{"umbral_anomalia", type number},
+						{"n_estimators", type number},
+						{"random_state", type number},
+						{"contaminacion_a_pct", type number},
+						{"contaminacion_b_pct", type number},
+						{"alertas_a", type number},
+						{"alertas_b", type number},
+						{"alertas_comunes", type number},
+						{"alertas_union", type number},
+						{"solo_a", type number},
+						{"solo_b", type number},
+						{"jaccard", type number},
+						{"jaccard_pct", type number},
+						{"retencion_alertas_pct", type number},
+						{"subconjunto_confirmado", type logical},
+						{"semilla_a", type number},
+						{"semilla_b", type number},
+						{"escenario", type text},
+						{"variable_excluida", type text},
+						{"numero_variables", type number},
+						{"alertas_perdidas", type number},
+						{"alertas_nuevas", type number},
+						{"modelo_a", type text},
+						{"modelo_b", type text},
+						{"numero_semillas", type number},
+						{"jaccard_promedio_pct", type number},
+						{"jaccard_minimo_pct", type number},
+						{"jaccard_maximo_pct", type number},
+						{"alertas_persistentes", type number},
+						{"union_alertas_semillas", type number},
+						{"persistencia_referencia_pct", type number},
+						{"persistencia_union_pct", type number},
+						{"reproducibilidad", type logical}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

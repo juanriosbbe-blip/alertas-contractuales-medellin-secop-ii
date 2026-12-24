@@ -1,0 +1,117 @@
+/// Puente par-contrato de recurrencia (90).
+table PuenteRec
+	lineageTag: f0db3bf4-cbc9-5c05-8059-3aed04c8ee4f
+
+	column id_vinculo
+		dataType: string
+		lineageTag: 01034283-1e84-5215-b3da-2aef2bbafdc1
+		summarizeBy: none
+		sourceColumn: id_vinculo
+
+		annotation SummarizationSetBy = User
+
+	column id_alerta
+		dataType: string
+		lineageTag: 5139cc40-df8d-55ea-9038-43a51b3c369b
+		summarizeBy: none
+		sourceColumn: id_alerta
+
+		annotation SummarizationSetBy = User
+
+	column id_contrato
+		dataType: string
+		lineageTag: a1f70c7b-5623-5c7e-88d6-a7dcb7374d83
+		summarizeBy: none
+		sourceColumn: id_contrato
+
+		annotation SummarizationSetBy = User
+
+	column posicion_contrato
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8e1a802b-827d-5c76-b0a4-9cf93165bd5a
+		summarizeBy: none
+		sourceColumn: posicion_contrato
+
+		annotation SummarizationSetBy = User
+
+	column id_proveedor
+		dataType: string
+		lineageTag: 30d8eff7-3609-5dd1-8993-84054aac0728
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: 584020e2-0fcb-5c1f-bf4e-716da94f2b8c
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column fecha_de_firma
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ad8cb55a-dffe-5937-9402-9e0b6385f1a2
+		summarizeBy: none
+		sourceColumn: fecha_de_firma
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a0eb293-b9d4-50ea-af14-660441f6081e
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: 1cbe55db-1459-59ab-bd15-73137c057281
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column categoria
+		dataType: string
+		lineageTag: 05643026-554a-5c5a-ad05-34dc198ac02b
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = User
+
+	partition PuenteRec = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "puente_recurrencia_contratos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_vinculo", type text},
+						{"id_alerta", type text},
+						{"id_contrato", type text},
+						{"posicion_contrato", Int64.Type},
+						{"id_proveedor", type text},
+						{"id_segmento", type text},
+						{"fecha_de_firma", type datetime},
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"categoria", type text}
+					}, "en-US"),
+				    // Fecha sin hora para relacionar con DimCalendario[fecha]
+				    SoloFecha = Table.TransformColumns(Tipos, {{"fecha_de_firma", DateTime.Date, type date}})
+				in
+				    SoloFecha
+
+	annotation PBI_ResultType = Table
+

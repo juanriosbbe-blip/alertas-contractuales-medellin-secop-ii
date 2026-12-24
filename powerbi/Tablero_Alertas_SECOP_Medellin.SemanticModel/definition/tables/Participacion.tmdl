@@ -1,0 +1,136 @@
+/// Participación de cada proveedor en su segmento (1.918).
+table Participacion
+	lineageTag: 40706323-d391-5481-9ad5-88f567072c21
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f74d1dc-372c-5477-9810-f5da4739badd
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = User
+
+	column modalidad
+		dataType: string
+		lineageTag: 96a2bf1b-8790-50d5-9475-5d8405abcf55
+		summarizeBy: none
+		sourceColumn: modalidad
+
+		annotation SummarizationSetBy = User
+
+	column categoria
+		dataType: string
+		lineageTag: 4a6a20e3-5391-5297-856c-d7fbf17f247f
+		summarizeBy: none
+		sourceColumn: categoria
+
+		annotation SummarizationSetBy = User
+
+	column contratos
+		dataType: int64
+		formatString: #,0
+		lineageTag: c8b70f03-1f57-5c4a-b2db-a953affb807d
+		summarizeBy: none
+		sourceColumn: contratos
+
+		annotation SummarizationSetBy = User
+
+	column valor_proveedor
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 0d11a704-3c1d-5820-85e2-d5d431db15b1
+		summarizeBy: none
+		sourceColumn: valor_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column valor_segmento
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 8a958f78-0443-5d59-81fb-84740ee1e265
+		summarizeBy: none
+		sourceColumn: valor_segmento
+
+		annotation SummarizationSetBy = User
+
+	column participacion
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 43e2b687-56a1-5e26-b37e-d6104be9a03b
+		summarizeBy: none
+		sourceColumn: participacion
+
+		annotation SummarizationSetBy = User
+
+	column aporte_HHI
+		dataType: double
+		formatString: #,0.00
+		lineageTag: d5d23646-7d36-5059-999d-ad6ea76f2927
+		summarizeBy: none
+		sourceColumn: aporte_HHI
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: ce7f522b-cc95-5a84-9f6f-04e8b7634f38
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column id_proveedor
+		dataType: string
+		lineageTag: 94b26839-518f-59a4-9068-5c233ba4fc2d
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column ranking_proveedor
+		dataType: int64
+		formatString: #,0
+		lineageTag: aecd1b7b-db39-51d1-8965-207335179063
+		summarizeBy: none
+		sourceColumn: ranking_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column participacion_pct
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1f724995-f0c1-501f-a001-c980678fc427
+		summarizeBy: none
+		sourceColumn: participacion_pct
+
+		annotation SummarizationSetBy = User
+
+	partition Participacion = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "participacion_proveedores.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"anio", Int64.Type},
+						{"modalidad", type text},
+						{"categoria", type text},
+						{"contratos", Int64.Type},
+						{"valor_proveedor", type number},
+						{"valor_segmento", type number},
+						{"participacion", type number},
+						{"aporte_HHI", type number},
+						{"id_segmento", type text},
+						{"id_proveedor", type text},
+						{"ranking_proveedor", Int64.Type},
+						{"participacion_pct", type number}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

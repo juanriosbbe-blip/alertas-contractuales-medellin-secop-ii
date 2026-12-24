@@ -1,0 +1,8 @@
+﻿parametro,valor
+n_estimators,200
+contamination,0.05
+random_state,42
+max_samples,auto
+max_features,1.0
+bootstrap,False
+n_jobs,-1

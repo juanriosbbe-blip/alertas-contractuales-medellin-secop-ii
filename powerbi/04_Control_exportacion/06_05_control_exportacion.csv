@@ -1,0 +1,11 @@
+﻿control,cumple,resultado
+Exportación de las 15 tablas,True,Conforme
+Exportación del modelo relacional,True,Conforme
+Exportación del diccionario,True,Conforme
+Conservación de los 248 campos,True,Conforme
+Conservación del total de registros,True,Conforme
+Integridad SHA-256 de los archivos,True,Conforme
+Correspondencia del contenido exportado,True,Conforme
+Ausencia de archivos duplicados,True,Conforme
+Existencia de los archivos exportados,True,Conforme
+Registro de pendientes documentales,True,Conforme

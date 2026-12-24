@@ -1,0 +1,4 @@
+﻿archivo,variable,registros_observados,registros_no_nulos,nulos_observados,porcentaje_nulos_observados,naturaleza_nulo,tratamiento_nulo_recomendado
+catalogo_alertas_powerbi.csv,tratamiento_recomendado,48,3,45,93.75,Documentación faltante,Conservar nulo hasta completar la revisión documental.
+catalogo_alertas_powerbi.csv,fuente,48,3,45,93.75,Documentación faltante,No inventar referencias. Completar mediante contraste con la evidencia original.
+evaluacion_alertas.csv,valor,47,41,6,12.766,Resultado pendiente o no disponible,Consultar el estado del indicador. No reemplazar por cero.

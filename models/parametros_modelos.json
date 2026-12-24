@@ -1,0 +1,26 @@
+{
+  "caracteristicas_historicas": [
+    "log_valor",
+    "frecuencia_directa_anio",
+    "log_dias_directa",
+    "tiene_anterior_directa"
+  ],
+  "caracteristicas_temporales": [
+    "log_valor",
+    "frecuencia_directa_acumulada",
+    "dias_anterior_directa",
+    "tiene_anterior_directa"
+  ],
+  "parametros_isolation_forest": {
+    "n_estimators": 200,
+    "contamination": 0.05,
+    "random_state": 42,
+    "max_samples": "auto",
+    "max_features": 1.0,
+    "bootstrap": false,
+    "n_jobs": -1
+  },
+  "umbral_historico": 0.6052471507555731,
+  "umbral_similitud": 0.8,
+  "maximo_dias_recurrencia": 30
+}

@@ -1,0 +1,21 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos monetarios originales,2734,2734.0,Conforme
+Contratos directos históricos,2528,2528.0,Conforme
+Contratos directos temporales,2528,2528.0,Conforme
+Identificadores coincidentes,2528,2528.0,Conforme
+Contratos históricos duplicados,0,0.0,Conforme
+Contratos temporales duplicados,0,0.0,Conforme
+Características históricas,4,4.0,Conforme
+Características temporales,4,4.0,Conforme
+Faltantes en matriz histórica,0,0.0,Conforme
+Faltantes estructurales temporales,1234,1234.0,Conforme
+Frecuencias acumuladas inferiores a uno,0,0.0,Conforme
+Frecuencias acumuladas superiores a frecuencia anual,0,0.0,Conforme
+Intervalos históricos negativos,0,0.0,Conforme
+Intervalos temporales no positivos observados,0,0.0,Conforme
+Antecedentes temporales iguales o posteriores,0,0.0,Conforme
+Valores infinitos en matriz histórica,0,0.0,Conforme
+Valores infinitos en matriz temporal,0,0.0,Conforme
+Contratos agrupados por año,2528,2528.0,Conforme
+Diferencia monetaria entre versiones,0,0.0,Conforme
+Inconsistencias entre indicador y ausencia de intervalo,0,0.0,Conforme

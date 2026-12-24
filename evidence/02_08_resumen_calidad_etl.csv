@@ -1,0 +1,8 @@
+﻿dimension,estado,controles
+Completitud,Conforme,3
+Conciliación financiera,Conforme,1
+Consistencia monetaria,Conforme,3
+Integridad referencial,Conforme,3
+Reproducibilidad,Conforme,3
+Trazabilidad,Conforme,2
+Unicidad,Conforme,3

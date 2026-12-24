@@ -1,0 +1,17 @@
+﻿control,cumple,resultado
+Alertas IF vinculadas a la base monetaria,True,Conforme
+Puntajes IF disponibles,True,Conforme
+Puntajes IF finitos,True,Conforme
+Puntajes IF superiores al umbral histórico,True,Conforme
+Primer contrato de cada par identificado,True,Conforme
+Segundo contrato de cada par identificado,True,Conforme
+Similitud textual dentro del criterio establecido,True,Conforme
+Intervalo temporal dentro del criterio histórico,True,Conforme
+Prioridades de recurrencia disponibles,True,Conforme
+Identificadores de recurrencia presentes en catálogo,True,Conforme
+Identificadores de concentración presentes en catálogo,True,Conforme
+Variaciones de concentración disponibles,True,Conforme
+Clasificación de persistencia disponible,True,Conforme
+Alertas integradas vinculadas a la base monetaria,True,Conforme
+Origen de las alertas integrado,True,Conforme
+Ausencia de duplicados en contratos con alertas,True,Conforme

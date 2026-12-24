@@ -1,0 +1,83 @@
+/// Proveedores seudonimizados (SHA-256).
+table DimProveedor
+	lineageTag: 459a0a36-7a80-5188-97fa-93a6e48cc2fa
+
+	column id_proveedor
+		dataType: string
+		lineageTag: ab163ae9-1ba8-575d-89cf-e4f780752c42
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column etiqueta_proveedor
+		dataType: string
+		lineageTag: 9885cc1e-0575-5445-8718-4283670ccc49
+		summarizeBy: none
+		sourceColumn: etiqueta_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column tiene_cobertura_monetaria
+		dataType: boolean
+		lineageTag: c2fd829d-fd01-53c8-9841-172eb21ca16e
+		summarizeBy: none
+		sourceColumn: tiene_cobertura_monetaria
+
+		annotation SummarizationSetBy = User
+
+	column evaluado_if_recurrencia
+		dataType: boolean
+		lineageTag: d1f4e224-cd04-5044-80c0-50de93ee8aa7
+		summarizeBy: none
+		sourceColumn: evaluado_if_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column tiene_alerta_if
+		dataType: boolean
+		lineageTag: 4473ed63-9541-5ca7-9644-8017dbc08a2c
+		summarizeBy: none
+		sourceColumn: tiene_alerta_if
+
+		annotation SummarizationSetBy = User
+
+	column tiene_alerta_recurrencia
+		dataType: boolean
+		lineageTag: 623608ac-c69f-5b0a-8954-0ec50c451a04
+		summarizeBy: none
+		sourceColumn: tiene_alerta_recurrencia
+
+		annotation SummarizationSetBy = User
+
+	column tiene_alerta_integrada
+		dataType: boolean
+		lineageTag: 8dd9644c-1361-5758-a56c-9e60e5a590b2
+		summarizeBy: none
+		sourceColumn: tiene_alerta_integrada
+
+		annotation SummarizationSetBy = User
+
+	partition DimProveedor = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_proveedor.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_proveedor", type text},
+						{"etiqueta_proveedor", type text},
+						{"tiene_cobertura_monetaria", type logical},
+						{"evaluado_if_recurrencia", type logical},
+						{"tiene_alerta_if", type logical},
+						{"tiene_alerta_recurrencia", type logical},
+						{"tiene_alerta_integrada", type logical}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

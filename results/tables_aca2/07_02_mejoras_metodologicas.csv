@@ -1,0 +1,10 @@
+﻿componente,version_original,version_actual,efecto
+Extracción de información,Consultas a SECOP II mediante API Socrata.,"Documentación de filtros, fuentes, fecha de extracción y limitaciones del respaldo.",Fortalecimiento de la trazabilidad.
+Integración y depuración ETL,Transformaciones y criterios de exclusión.,"Matrices de calidad, exclusiones y comparación de bases contractuales.",Conservación de las poblaciones analíticas.
+Ingeniería de características,Variables monetarias y temporales históricas.,Diccionario de características y construcción de variables con antecedentes disponibles.,Reducción del riesgo de fuga de información.
+Representación textual,TF-IDF y similitud del coseno.,"Documentación de matrices, vocabulario, cobertura y dispersión.",Mayor transparencia del procedimiento.
+Isolation Forest,Ajuste y detección sobre la muestra histórica.,"Pipeline temporal complementario con entrenamiento 2023, validación 2024 y prueba 2025.",Evaluación temporal complementaria.
+Hiperparámetros,"200 árboles, contaminación 0.05 y semilla 42.",Análisis de sensibilidad y estabilidad frente a diferentes configuraciones.,Evaluación de estabilidad del modelo.
+Evaluación de alertas,Resultados de las técnicas analíticas.,"Controles de consistencia, estabilidad, complementariedad y trazabilidad.",Fortalecimiento de la evaluación metodológica.
+Protección de datos,Identificadores seudonimizados.,Verificación de correspondencia SHA-256 y documentación de limitaciones.,Fortalecimiento de los controles de protección.
+Power BI,"Tablas, diccionario y modelo relacional.","Verificación de claves, cobertura documental e integridad de archivos exportados.",Conservación de los productos originales.

@@ -1,0 +1,19 @@
+﻿dimension,indicador,valor_esperado,valor_obtenido,estado,evidencia
+Unicidad,Identificadores duplicados en base general,0,0.0,Conforme,2.7
+Unicidad,Identificadores duplicados en base depurada,0,0.0,Conforme,2.7
+Unicidad,Identificadores duplicados en base monetaria,0,0.0,Conforme,2.7
+Completitud,Identificadores contractuales nulos,0,0.0,Conforme,2.7
+Completitud,Objetos contractuales vacíos,0,0.0,Conforme,2.5
+Completitud,Fechas de firma inválidas,0,0.0,Conforme,2.3
+Consistencia monetaria,Valores negativos en base general,0,0.0,Conforme,2.3
+Consistencia monetaria,Valores nulos en base monetaria,0,0.0,Conforme,2.6
+Consistencia monetaria,Valores iguales o inferiores a cero en base monetaria,0,0.0,Conforme,2.6
+Integridad referencial,Contratos depurados fuera de la base general,0,0.0,Conforme,2.7
+Integridad referencial,Contratos monetarios fuera de la base depurada,0,0.0,Conforme,2.7
+Integridad referencial,Contratos incluidos y excluidos simultáneamente,0,0.0,Conforme,2.7
+Trazabilidad,Contratos generales sin trazabilidad,0,0.0,Conforme,2.7
+Trazabilidad,Registros excluidos sin motivo documentado,0,0.0,Conforme,2.6
+Reproducibilidad,Diferencias de identificadores históricos,0,0.0,Conforme,2.7
+Reproducibilidad,Diferencias en variables de calidad,0,0.0,Conforme,2.6
+Reproducibilidad,Diferencias en clasificación contractual,0,0.0,Conforme,2.5
+Conciliación financiera,Diferencia monetaria después de exclusiones,0,0.0,Conforme,2.6 - 2.7

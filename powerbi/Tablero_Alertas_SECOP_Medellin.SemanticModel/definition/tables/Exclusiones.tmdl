@@ -1,0 +1,74 @@
+/// Contratos excluidos durante la depuración (103).
+table Exclusiones
+	lineageTag: 4ce7b6b8-8632-5bd2-aa6a-7c3842228471
+
+	column id_contrato
+		dataType: string
+		lineageTag: ea819a4a-6f29-58c2-ace7-b655eafb6cde
+		summarizeBy: none
+		sourceColumn: id_contrato
+
+		annotation SummarizationSetBy = User
+
+	column estado_contrato
+		dataType: string
+		lineageTag: d3d9fb4a-5d8d-5794-91b5-1eff10556da9
+		summarizeBy: none
+		sourceColumn: estado_contrato
+
+		annotation SummarizationSetBy = User
+
+	column modalidad_de_contratacion
+		dataType: string
+		lineageTag: 33f3da98-b70e-5779-89b2-bc24409021be
+		summarizeBy: none
+		sourceColumn: modalidad_de_contratacion
+
+		annotation SummarizationSetBy = User
+
+	column categoria_final_analitica
+		dataType: string
+		lineageTag: 42b2cf6f-c54d-5ec5-b915-abdad109c5fd
+		summarizeBy: none
+		sourceColumn: categoria_final_analitica
+
+		annotation SummarizationSetBy = User
+
+	column etapa_exclusion
+		dataType: string
+		lineageTag: c8dc17d5-3135-54b3-92ef-5f4852153801
+		summarizeBy: none
+		sourceColumn: etapa_exclusion
+
+		annotation SummarizationSetBy = User
+
+	column motivo_exclusion
+		dataType: string
+		lineageTag: e4b6ef8a-6fea-5efc-b0df-f4b64b41583e
+		summarizeBy: none
+		sourceColumn: motivo_exclusion
+
+		annotation SummarizationSetBy = User
+
+	partition Exclusiones = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "detalle_exclusiones_etl.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_contrato", type text},
+						{"estado_contrato", type text},
+						{"modalidad_de_contratacion", type text},
+						{"categoria_final_analitica", type text},
+						{"etapa_exclusion", type text},
+						{"motivo_exclusion", type text}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,19 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos monetarios analizados,2734,2734.0,Conforme
+Segmentos monetarios,47,47.0,Conforme
+Registros proveedor-segmento,1918,1918.0,Conforme
+Contratos agrupados por proveedor,2734,2734.0,Conforme
+Contratos agrupados por segmento,2734,2734.0,Conforme
+Diferencia monetaria frente al ETL,0,0.0,Conforme
+Diferencia monetaria agrupada,0,-0.0,Conforme
+Segmentos con participaciones distintas de 100%,0,0.0,Conforme
+Segmentos con CR1 fuera de rango,0,0.0,Conforme
+Segmentos con CR5 fuera de rango,0,0.0,Conforme
+Segmentos con CR5 inferior a CR1,0,0.0,Conforme
+Segmentos con HHI superior a 10000,0,0.0,Conforme
+Segmentos con HHI inferior al mínimo teórico,0,0.0,Conforme
+Segmentos con proveedores efectivos fuera de rango,0,0.0,Conforme
+Segmentos con hasta cinco proveedores y CR5 distinto de 100%,0,0.0,Conforme
+Segmentos con proveedor único y HHI distinto de 10000,0,0.0,Conforme
+Segmentos con diferencias históricas,0,0.0,Conforme
+Segmentos duplicados,0,0.0,Conforme

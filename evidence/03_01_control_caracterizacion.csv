@@ -1,0 +1,9 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos base general,2837,2837.0,Conforme
+Contratos base monetaria,2734,2734.0,Conforme
+Modalidades analizadas,3,3.0,Conforme
+Años analizados,3,3.0,Conforme
+Identificadores duplicados,0,0.0,Conforme
+Fechas de firma inválidas,0,0.0,Conforme
+Valores no positivos en base monetaria,0,0.0,Conforme
+Diferencia monetaria frente al ETL,0,0.0,Conforme

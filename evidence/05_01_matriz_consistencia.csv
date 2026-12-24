@@ -1,0 +1,21 @@
+﻿componente,indicador,valor_referencia,valor_verificado,diferencia,resultado
+Base analítica,Contratos de la base monetaria,2734,2734,0,Conforme
+Base analítica,Identificadores contractuales únicos,2734,2734,0,Conforme
+Concentración,Segmentos monetarios analizados,47,47,0,Conforme
+Concentración,Segmentos candidatos a comparación,13,13,0,Conforme
+Concentración,Señales históricas conservadas,3,3,0,Conforme
+Isolation Forest,Contratos de contratación directa,2528,2528,0,Conforme
+Isolation Forest,Alertas históricas,127,127,0,Conforme
+Recurrencia,Pares similares iniciales,65,65,0,Conforme
+Recurrencia,Pares finales,45,45,0,Conforme
+Recurrencia,Contratos únicos involucrados,90,90,0,Conforme
+Recurrencia,Pares coincidentes con el respaldo histórico,45,45,0,Conforme
+Integración,Contratos identificados por ambos métodos,27,27,0,Conforme
+Integración,Contratos identificados solo por Isolation Forest,100,100,0,Conforme
+Integración,Contratos identificados solo por recurrencia,63,63,0,Conforme
+Integración,Contratos únicos con alertas,190,190,0,Conforme
+Integración,Contratos sin alertas,2338,2338,0,Conforme
+Catálogo,Registros de concentración y recurrencia,48,48,0,Conforme
+Validación temporal,Contratos del conjunto de prueba,823,823,0,Conforme
+Validación temporal,Alertas del conjunto de prueba,65,65,0,Conforme
+Validación temporal,Alertas totales del modelo temporal,167,167,0,Conforme

@@ -1,0 +1,6 @@
+﻿indicador,resultado_original,resultado_actual,coincidencias,solo_original,solo_actual,jaccard,cumple
+Contratos alertados por Isolation Forest,127,127,127,0,0,1.0,True
+Contratos alertados por recurrencia,90,90,90,0,0,1.0,True
+Contratos alertados por ambos métodos,27,27,27,0,0,1.0,True
+Contratos con alertas integradas,190,190,190,0,0,1.0,True
+Pares de recurrencia contractual,45,45,45,0,0,1.0,True

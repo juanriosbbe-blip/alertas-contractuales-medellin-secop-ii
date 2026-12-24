@@ -1,0 +1,9 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Documentos distintos,1409,1409,Conforme
+Nombres distintos después de limpieza inicial,1409,1409,Conforme
+Documentos con varios nombres inicialmente,4,4,Conforme
+Documentos que requieren revisión,3,3,Conforme
+Contratos con proveedor por revisar,8,8,Conforme
+Identificadores provisionales,1412,1412,Conforme
+Total de contratos,2837,2837,Conforme
+Contratos únicos,2837,2837,Conforme

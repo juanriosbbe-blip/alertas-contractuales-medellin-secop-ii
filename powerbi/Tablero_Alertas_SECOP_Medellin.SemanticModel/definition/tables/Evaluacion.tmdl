@@ -1,0 +1,122 @@
+/// Indicadores de evaluación de alertas (47).
+table Evaluacion
+	lineageTag: e028c801-2454-502c-9f0b-cb4e1e8aca9f
+
+	column id_evaluacion
+		dataType: int64
+		formatString: 0
+		lineageTag: 1dfc5569-5d8c-5768-863f-74b217fdad54
+		summarizeBy: none
+		sourceColumn: id_evaluacion
+
+		annotation SummarizationSetBy = User
+
+	column criterio
+		dataType: string
+		lineageTag: fc7737e9-fab5-5a3b-904e-28395f9b18d2
+		summarizeBy: none
+		sourceColumn: criterio
+
+		annotation SummarizationSetBy = User
+
+	column tecnica
+		dataType: string
+		lineageTag: dbde2794-c1e1-5d78-acfc-3d018ce8934d
+		summarizeBy: none
+		sourceColumn: tecnica
+
+		annotation SummarizationSetBy = User
+
+	column indicador
+		dataType: string
+		lineageTag: 89054487-032a-5d5b-bdc6-3fbea1f369cf
+		summarizeBy: none
+		sourceColumn: indicador
+
+		annotation SummarizationSetBy = User
+
+	column valor
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 42b68632-29d1-556f-8663-8c4cad245ea7
+		summarizeBy: none
+		sourceColumn: valor
+
+		annotation SummarizationSetBy = User
+
+	column unidad
+		dataType: string
+		lineageTag: b7351fb4-ec50-56b3-96fc-439e7cf50567
+		summarizeBy: none
+		sourceColumn: unidad
+
+		annotation SummarizationSetBy = User
+
+	column estado
+		dataType: string
+		lineageTag: ef9a401c-e868-5ab9-90e2-0090526f8731
+		summarizeBy: none
+		sourceColumn: estado
+
+		annotation SummarizationSetBy = User
+
+	column interpretacion
+		dataType: string
+		lineageTag: a2c0d55a-fabb-5f2c-86d3-3c86ed5bdff7
+		summarizeBy: none
+		sourceColumn: interpretacion
+
+		annotation SummarizationSetBy = User
+
+	column fuente_evidencia
+		dataType: string
+		lineageTag: 4b75161a-c96e-5e04-a48e-aa5a6618cfb1
+		summarizeBy: none
+		sourceColumn: fuente_evidencia
+
+		annotation SummarizationSetBy = User
+
+	column version_evaluacion
+		dataType: string
+		lineageTag: bea605a0-fe0f-56ea-9ad4-f97f29078aa3
+		summarizeBy: none
+		sourceColumn: version_evaluacion
+
+		annotation SummarizationSetBy = User
+
+	column objetivo_especifico
+		dataType: int64
+		formatString: #,0
+		lineageTag: c4521b47-a5b3-5d61-b85c-b5ec8956ac3f
+		summarizeBy: none
+		sourceColumn: objetivo_especifico
+
+		annotation SummarizationSetBy = User
+
+	partition Evaluacion = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "evaluacion_alertas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"id_evaluacion", Int64.Type},
+						{"criterio", type text},
+						{"tecnica", type text},
+						{"indicador", type text},
+						{"valor", type number},
+						{"unidad", type text},
+						{"estado", type text},
+						{"interpretacion", type text},
+						{"fuente_evidencia", type text},
+						{"version_evaluacion", type text},
+						{"objetivo_especifico", Int64.Type}
+					}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

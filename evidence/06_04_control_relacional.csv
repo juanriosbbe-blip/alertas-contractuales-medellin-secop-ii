@@ -1,0 +1,17 @@
+﻿control,cumple,resultado
+Matriz original recuperada,True,Conforme
+Conservación de las 14 relaciones,True,Conforme
+Conservación de las 15 tablas,True,Conforme
+Ausencia de relaciones duplicadas,True,Conforme
+Existencia de tablas relacionadas,True,Conforme
+Existencia de campos relacionados,True,Conforme
+Unicidad de claves del lado uno,True,Conforme
+Ausencia de claves nulas en origen,True,Conforme
+Ausencia de claves nulas en destino,True,Conforme
+Ausencia de claves huérfanas,True,Conforme
+Integridad referencial,True,Conforme
+Conservación de 13 relaciones activas,True,Conforme
+Conservación de una relación inactiva,True,Conforme
+Cardinalidad propuesta uno a muchos,True,Conforme
+Dirección de filtro única,True,Conforme
+Correspondencia con matriz histórica,True,Conforme

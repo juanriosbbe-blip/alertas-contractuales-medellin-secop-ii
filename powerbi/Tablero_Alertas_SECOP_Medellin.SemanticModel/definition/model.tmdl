@@ -1,0 +1,33 @@
+model Model
+	culture: es-CO
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["RutaDatos", "Alertas", "Contratos", "Catalogo", "ETL", "DetalleConc", "Exclusiones", "Recurrencia", "DimCalendario", "DimProveedor", "DimSegmento", "Evaluacion", "EvalIF", "Concentracion", "Participacion", "PuenteRec", "Medidas"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Alertas
+ref table Contratos
+ref table Catalogo
+ref table ETL
+ref table DetalleConc
+ref table Exclusiones
+ref table Recurrencia
+ref table DimCalendario
+ref table DimProveedor
+ref table DimSegmento
+ref table Evaluacion
+ref table EvalIF
+ref table Concentracion
+ref table Participacion
+ref table PuenteRec
+ref table Medidas
+
+ref cultureInfo es-CO
+

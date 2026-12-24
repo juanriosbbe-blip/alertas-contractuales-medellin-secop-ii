@@ -1,0 +1,10 @@
+﻿variable,version,descripcion,formula,unidad,tipo,justificacion,tratamiento
+log_valor,Ambos,Valor contractual,log1p(valor contractual),Logaritmo natural,Continua,Reducir asimetría monetaria,No requiere imputación
+frecuencia_directa_anio,Histórico,Frecuencia anual completa,Conteo de contratos por proveedor y año,Contratos,Discreta,Identificar intensidad contractual retrospectiva,Incluye información posterior
+frecuencia_directa_acumulada,Temporal,Frecuencia acumulada,Conteo por proveedor y año hasta fecha actual,Contratos,Discreta,Identificar intensidad contractual observada,No utiliza fechas posteriores
+dias_anterior_directa,Histórico,Intervalo contractual,Fecha actual menos fecha del contrato anterior,Días,Continua,Identificar proximidad temporal,Nulo si no existe antecedente
+log_dias_directa,Histórico,Intervalo transformado,log1p(intervalo imputado con mediana global),Logaritmo natural,Continua,Reducir asimetría temporal,Imputación global histórica
+dias_anterior_observado,Temporal,Intervalo temporal observado,Fecha actual menos fecha estrictamente anterior,Días,Continua,Identificar proximidad sin orden artificial,Nulo si no existe antecedente
+log_dias_observado,Temporal,Intervalo observado transformado,log1p(intervalo observado),Logaritmo natural,Continua,Reducir asimetría temporal,Imputación posterior con entrenamiento
+tiene_anterior_directa,Histórico,Antecedente contractual,1 si existe contrato anterior; 0 si no existe,Binaria,Discreta,Diferenciar ausencia de antecedentes,No requiere imputación
+tiene_anterior_observado,Temporal,Antecedente estrictamente anterior,1 si existe fecha anterior; 0 si no existe,Binaria,Discreta,Identificar antecedentes disponibles,No requiere imputación

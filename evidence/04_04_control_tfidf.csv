@@ -1,0 +1,19 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Contratos monetarios originales,2734,2734,Conforme
+Contratos duplicados,0,0,Conforme
+Contratos textuales válidos,2734,2734,Conforme
+Contratos registrados en grupos,2734,2734,Conforme
+Grupos elegibles vectorizados,530,530,Conforme
+Contratos elegibles vectorizados,1378,1378,Conforme
+Grupos sin vocabulario,0,0,Conforme
+Identificadores vectorizados duplicados,0,0,Conforme
+Diferencias de identificadores elegibles,0,0,Conforme
+Vectores locales iguales a cero,0,0,Conforme
+Vectores locales con norma no unitaria,0,0,Conforme
+Documentos en matriz global,2734,2734,Conforme
+Términos del vocabulario global,8293,8293,Conforme
+Vectores globales con norma no unitaria,0,0,Conforme
+Error de fórmula IDF superior a tolerancia,0,0,Conforme
+Pares posibles consolidados,1634,1634,Conforme
+Dispersión fuera del rango 0-100,0,0,Conforme
+Diferencias de cobertura por modalidad y año,0,0,Conforme

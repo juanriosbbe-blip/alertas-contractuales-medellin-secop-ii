@@ -1,0 +1,51 @@
+﻿id_segmento,anio,modalidad,categoria,tiene_cobertura_monetaria,elegible_comparacion_concentracion,tiene_alerta_concentracion_original,tiene_alerta_recurrencia
+2023|Contratación directa|Arrendamiento de inmuebles,2023,Contratación directa,Arrendamiento de inmuebles,True,True,False,False
+2023|Contratación directa|Comodato,2023,Contratación directa,Comodato,False,False,False,False
+2023|Contratación directa|Obra,2023,Contratación directa,Obra,True,False,False,False
+2023|Contratación directa|Otro,2023,Contratación directa,Otro,True,False,False,False
+2023|Contratación directa|Prestación de servicios,2023,Contratación directa,Prestación de servicios,True,True,False,True
+2023|Mínima cuantía|Compraventa,2023,Mínima cuantía,Compraventa,True,False,False,False
+2023|Mínima cuantía|Consultoría,2023,Mínima cuantía,Consultoría,True,False,False,False
+2023|Mínima cuantía|Otro,2023,Mínima cuantía,Otro,True,False,False,False
+2023|Mínima cuantía|Prestación de servicios,2023,Mínima cuantía,Prestación de servicios,True,True,False,False
+2023|Mínima cuantía|Suministros,2023,Mínima cuantía,Suministros,True,True,False,False
+2023|Selección Abreviada de Menor Cuantía|Obra,2023,Selección Abreviada de Menor Cuantía,Obra,True,False,False,False
+2023|Selección Abreviada de Menor Cuantía|Otro,2023,Selección Abreviada de Menor Cuantía,Otro,True,False,False,False
+2023|Selección Abreviada de Menor Cuantía|Prestación de servicios,2023,Selección Abreviada de Menor Cuantía,Prestación de servicios,True,True,False,False
+2024|Contratación directa|Arrendamiento,2024,Contratación directa,Arrendamiento,True,False,False,False
+2024|Contratación directa|Arrendamiento de inmuebles,2024,Contratación directa,Arrendamiento de inmuebles,True,True,False,False
+2024|Contratación directa|Interadministrativo,2024,Contratación directa,Interadministrativo,True,False,False,False
+2024|Contratación directa|Operaciones de Crédito Público,2024,Contratación directa,Operaciones de Crédito Público,True,False,False,False
+2024|Contratación directa|Otro,2024,Contratación directa,Otro,True,False,False,False
+2024|Contratación directa|Prestación de servicios,2024,Contratación directa,Prestación de servicios,True,True,False,True
+2024|Contratación directa|Servicios,2024,Contratación directa,Servicios,True,False,False,False
+2024|Contratación directa|Suministros,2024,Contratación directa,Suministros,True,False,False,False
+2024|Mínima cuantía|Compraventa,2024,Mínima cuantía,Compraventa,True,False,False,False
+2024|Mínima cuantía|Consultoría,2024,Mínima cuantía,Consultoría,True,False,False,False
+2024|Mínima cuantía|Obra,2024,Mínima cuantía,Obra,True,False,False,False
+2024|Mínima cuantía|Otro,2024,Mínima cuantía,Otro,True,False,False,False
+2024|Mínima cuantía|Prestación de servicios,2024,Mínima cuantía,Prestación de servicios,True,True,False,False
+2024|Mínima cuantía|Suministros,2024,Mínima cuantía,Suministros,True,False,False,False
+2024|Selección Abreviada de Menor Cuantía|Obra,2024,Selección Abreviada de Menor Cuantía,Obra,True,False,False,False
+2024|Selección Abreviada de Menor Cuantía|Otro,2024,Selección Abreviada de Menor Cuantía,Otro,True,False,False,False
+2024|Selección Abreviada de Menor Cuantía|Prestación de servicios,2024,Selección Abreviada de Menor Cuantía,Prestación de servicios,True,True,False,False
+2024|Selección Abreviada de Menor Cuantía|Suministros,2024,Selección Abreviada de Menor Cuantía,Suministros,True,False,False,False
+2025|Contratación directa|Arrendamiento de inmuebles,2025,Contratación directa,Arrendamiento de inmuebles,True,True,False,False
+2025|Contratación directa|Estudios y diseños,2025,Contratación directa,Estudios y diseños,True,False,False,False
+2025|Contratación directa|Infraestructura,2025,Contratación directa,Infraestructura,True,False,False,False
+2025|Contratación directa|Interadministrativo,2025,Contratación directa,Interadministrativo,False,False,False,False
+2025|Contratación directa|Interventoría,2025,Contratación directa,Interventoría,True,False,False,False
+2025|Contratación directa|Obra,2025,Contratación directa,Obra,True,False,False,False
+2025|Contratación directa|Operaciones de Crédito Público,2025,Contratación directa,Operaciones de Crédito Público,True,False,False,False
+2025|Contratación directa|Otro,2025,Contratación directa,Otro,False,False,False,False
+2025|Contratación directa|Prestación de servicios,2025,Contratación directa,Prestación de servicios,True,True,True,True
+2025|Contratación directa|Programas de atención social,2025,Contratación directa,Programas de atención social,True,False,False,False
+2025|Contratación directa|Servicios,2025,Contratación directa,Servicios,True,False,False,False
+2025|Contratación directa|Suministros,2025,Contratación directa,Suministros,True,False,False,False
+2025|Mínima cuantía|Compraventa,2025,Mínima cuantía,Compraventa,True,False,False,False
+2025|Mínima cuantía|Obra,2025,Mínima cuantía,Obra,True,False,False,False
+2025|Mínima cuantía|Otro,2025,Mínima cuantía,Otro,True,False,False,False
+2025|Mínima cuantía|Prestación de servicios,2025,Mínima cuantía,Prestación de servicios,True,True,True,False
+2025|Mínima cuantía|Suministros,2025,Mínima cuantía,Suministros,True,False,False,False
+2025|Selección Abreviada de Menor Cuantía|Obra,2025,Selección Abreviada de Menor Cuantía,Obra,True,False,False,False
+2025|Selección Abreviada de Menor Cuantía|Prestación de servicios,2025,Selección Abreviada de Menor Cuantía,Prestación de servicios,True,True,True,False

@@ -1,0 +1,328 @@
+/// Base contractual depurada (2.744). Granularidad: contrato.
+table Contratos
+	lineageTag: 16939e5e-fdc9-5070-9f39-a76a1326ea1f
+
+	column nombre_entidad
+		dataType: string
+		lineageTag: f0a06c82-b95c-5f32-941a-7e85af32f2fc
+		summarizeBy: none
+		sourceColumn: nombre_entidad
+
+		annotation SummarizationSetBy = User
+
+	column departamento
+		dataType: string
+		lineageTag: 90d44b78-50b5-5921-8073-0789bf8c8d33
+		summarizeBy: none
+		sourceColumn: departamento
+
+		annotation SummarizationSetBy = User
+
+	column ciudad
+		dataType: string
+		lineageTag: 630f7dd5-f816-530d-9f99-8c5bb43df620
+		summarizeBy: none
+		sourceColumn: ciudad
+
+		annotation SummarizationSetBy = User
+
+	column id_contrato
+		dataType: string
+		lineageTag: 97bc673c-69f1-58f0-8812-470534ae5efb
+		summarizeBy: none
+		sourceColumn: id_contrato
+
+		annotation SummarizationSetBy = User
+
+	column proceso_de_compra
+		dataType: string
+		lineageTag: 9f3c939a-f4a6-5d70-a80e-1b5aa743944c
+		summarizeBy: none
+		sourceColumn: proceso_de_compra
+
+		annotation SummarizationSetBy = User
+
+	column referencia_del_contrato
+		dataType: string
+		lineageTag: ead34923-a5dd-5b26-883a-ef01f4eb0bed
+		summarizeBy: none
+		sourceColumn: referencia_del_contrato
+
+		annotation SummarizationSetBy = User
+
+	column estado_contrato
+		dataType: string
+		lineageTag: 845b71ef-59c5-538d-8610-102cf8bd291a
+		summarizeBy: none
+		sourceColumn: estado_contrato
+
+		annotation SummarizationSetBy = User
+
+	column codigo_de_categoria_principal
+		dataType: string
+		lineageTag: 88ba397f-d8fe-5924-89bf-d0ebea3e53c3
+		summarizeBy: none
+		sourceColumn: codigo_de_categoria_principal
+
+		annotation SummarizationSetBy = User
+
+	column tipo_de_contrato
+		dataType: string
+		lineageTag: 37411c00-5833-5a40-99ce-95e87e9e8f93
+		summarizeBy: none
+		sourceColumn: tipo_de_contrato
+
+		annotation SummarizationSetBy = User
+
+	column modalidad_de_contratacion
+		dataType: string
+		lineageTag: 807a3465-f3d5-5308-a138-eeb017407d7c
+		summarizeBy: none
+		sourceColumn: modalidad_de_contratacion
+
+		annotation SummarizationSetBy = User
+
+	column justificacion_modalidad_de
+		dataType: string
+		lineageTag: 7e4bcd61-2005-5435-9adf-624f2546cd9c
+		summarizeBy: none
+		sourceColumn: justificacion_modalidad_de
+
+		annotation SummarizationSetBy = User
+
+	column fecha_de_firma
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 795f0468-b6cc-59eb-9fd1-11a23a291bb8
+		summarizeBy: none
+		sourceColumn: fecha_de_firma
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fecha_de_inicio_del_contrato
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: aa114e7d-4e40-5776-8422-97332b92f821
+		summarizeBy: none
+		sourceColumn: fecha_de_inicio_del_contrato
+
+		annotation SummarizationSetBy = User
+
+	column fecha_de_fin_del_contrato
+		dataType: dateTime
+		formatString: dd/mm/yyyy hh:nn
+		lineageTag: 9469ba09-881c-55bb-a8a3-91cb56840a16
+		summarizeBy: none
+		sourceColumn: fecha_de_fin_del_contrato
+
+		annotation SummarizationSetBy = User
+
+	column es_grupo
+		dataType: string
+		lineageTag: 7a76fd2a-13f5-5652-8068-26d7a6447fe6
+		summarizeBy: none
+		sourceColumn: es_grupo
+
+		annotation SummarizationSetBy = User
+
+	column es_pyme
+		dataType: string
+		lineageTag: f5d64748-3235-577f-80ef-26d55c6739ff
+		summarizeBy: none
+		sourceColumn: es_pyme
+
+		annotation SummarizationSetBy = User
+
+	column origen_de_los_recursos
+		dataType: string
+		lineageTag: db9f50b6-32d2-549d-82ca-20ba51425551
+		summarizeBy: none
+		sourceColumn: origen_de_los_recursos
+
+		annotation SummarizationSetBy = User
+
+	column destino_gasto
+		dataType: string
+		lineageTag: 5130b5e5-65be-58b3-97e0-5cb925770b33
+		summarizeBy: none
+		sourceColumn: destino_gasto
+
+		annotation SummarizationSetBy = User
+
+	column valor_del_contrato
+		dataType: double
+		formatString: \$#,0
+		lineageTag: 75932905-938f-592a-a94e-702a8d6f82be
+		summarizeBy: none
+		sourceColumn: valor_del_contrato
+
+		annotation SummarizationSetBy = User
+
+	column categoria_final_analitica
+		dataType: string
+		lineageTag: 95fb2a74-03f8-545a-a87d-2d6590536389
+		summarizeBy: none
+		sourceColumn: categoria_final_analitica
+
+		annotation SummarizationSetBy = User
+
+	column anio_firma
+		dataType: int64
+		formatString: 0
+		lineageTag: 1a3e318e-d31f-54a2-9cc0-402463c101a0
+		summarizeBy: none
+		sourceColumn: anio_firma
+
+		annotation SummarizationSetBy = User
+
+	column valor_nominal
+		dataType: boolean
+		lineageTag: 54f14358-6ba1-5c33-8853-1a2a31966c57
+		summarizeBy: none
+		sourceColumn: valor_nominal
+
+		annotation SummarizationSetBy = User
+
+	column tratamiento_calidad
+		dataType: string
+		lineageTag: a8f7b6b2-13a0-50f8-93a7-38cb22139878
+		summarizeBy: none
+		sourceColumn: tratamiento_calidad
+
+		annotation SummarizationSetBy = User
+
+	column apto_monetario_57
+		dataType: boolean
+		lineageTag: 26ee3542-86af-5cf6-9901-81fb0358f0ae
+		summarizeBy: none
+		sourceColumn: apto_monetario_57
+
+		annotation SummarizationSetBy = User
+
+	column coincide_proceso
+		dataType: boolean
+		lineageTag: 7803b01f-76a6-5996-a98e-dfa85a4014b3
+		summarizeBy: none
+		sourceColumn: coincide_proceso
+
+		annotation SummarizationSetBy = User
+
+	column id_proveedor
+		dataType: string
+		lineageTag: db8fc7fb-2837-5fee-a6bd-94d2308d25cb
+		summarizeBy: none
+		sourceColumn: id_proveedor
+
+		annotation SummarizationSetBy = User
+
+	column id_segmento
+		dataType: string
+		lineageTag: 6c689757-2105-5a65-b94f-f8676a1187e4
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = User
+
+	column mes_firma
+		dataType: int64
+		formatString: #,0
+		lineageTag: f7a49455-17fc-5ca6-8c88-37f7992c40a9
+		summarizeBy: none
+		sourceColumn: mes_firma
+
+		annotation SummarizationSetBy = User
+
+	column trimestre_firma
+		dataType: int64
+		formatString: #,0
+		lineageTag: 990445a3-25df-5e3f-a2c0-94243a7e10b4
+		summarizeBy: none
+		sourceColumn: trimestre_firma
+
+		annotation SummarizationSetBy = User
+
+	column periodo_firma
+		dataType: string
+		lineageTag: ea58661f-d60a-5b2f-b9a5-af4282c61ff5
+		summarizeBy: none
+		sourceColumn: periodo_firma
+
+		annotation SummarizationSetBy = User
+
+	column duracion_calendario_dias
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 8f111ba8-6abb-5437-8581-5d4f376a1c91
+		summarizeBy: none
+		sourceColumn: duracion_calendario_dias
+
+		annotation SummarizationSetBy = User
+
+	column url_secop
+		dataType: string
+		lineageTag: eefb3d8a-f45d-58f2-9957-090c802fad2d
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: url_secop
+
+		annotation SummarizationSetBy = User
+
+	column 'Etiqueta proveedor' = RELATED(DimProveedor[etiqueta_proveedor])
+		dataType: string
+		lineageTag: 7ac76224-71c1-5501-b518-ea6579118945
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	partition Contratos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "base_contractual_powerbi.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // Celdas vacías del CSV se conservan como nulos
+				    Nulos = Table.ReplaceValue(Encabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(Encabezados)),
+				    // Configuración regional inglés (EE. UU.) porque los decimales vienen con punto
+				    Tipos = Table.TransformColumnTypes(Nulos, {
+						{"nombre_entidad", type text},
+						{"departamento", type text},
+						{"ciudad", type text},
+						{"id_contrato", type text},
+						{"proceso_de_compra", type text},
+						{"referencia_del_contrato", type text},
+						{"estado_contrato", type text},
+						{"codigo_de_categoria_principal", type text},
+						{"tipo_de_contrato", type text},
+						{"modalidad_de_contratacion", type text},
+						{"justificacion_modalidad_de", type text},
+						{"fecha_de_firma", type datetime},
+						{"fecha_de_inicio_del_contrato", type datetime},
+						{"fecha_de_fin_del_contrato", type datetime},
+						{"es_grupo", type text},
+						{"es_pyme", type text},
+						{"origen_de_los_recursos", type text},
+						{"destino_gasto", type text},
+						{"valor_del_contrato", type number},
+						{"categoria_final_analitica", type text},
+						{"anio_firma", Int64.Type},
+						{"valor_nominal", type logical},
+						{"tratamiento_calidad", type text},
+						{"apto_monetario_57", type logical},
+						{"coincide_proceso", type logical},
+						{"id_proveedor", type text},
+						{"id_segmento", type text},
+						{"mes_firma", Int64.Type},
+						{"trimestre_firma", Int64.Type},
+						{"periodo_firma", type text},
+						{"duracion_calendario_dias", type number},
+						{"url_secop", type text}
+					}, "en-US"),
+				    // Fecha sin hora para relacionar con DimCalendario[fecha]
+				    SoloFecha = Table.TransformColumns(Tipos, {{"fecha_de_firma", DateTime.Date, type date}})
+				in
+				    SoloFecha
+
+	annotation PBI_ResultType = Table
+

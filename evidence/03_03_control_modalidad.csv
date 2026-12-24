@@ -1,0 +1,11 @@
+﻿control,valor_esperado,valor_obtenido,estado
+Modalidades analizadas,3,3.0,Conforme
+Contratos en distribución general,2837,2837.0,Conforme
+Contratos en distribución anual,2837,2837.0,Conforme
+Contratos en distribución monetaria,2734,2734.0,Conforme
+Contratos monetarios por año y modalidad,2734,2734.0,Conforme
+Contratos excluidos,103,103.0,Conforme
+Diferencia monetaria por modalidad,0,-0.0,Conforme
+Diferencia monetaria por año y modalidad,0,-0.0,Conforme
+Contratos sin modalidad,0,0.0,Conforme
+Contratos fuera de modalidades seleccionadas,0,0.0,Conforme
