@@ -2,7 +2,7 @@
 
 Código, datos y resultados del proyecto de grado *Herramienta analítica para la generación de alertas sobre patrones contractuales atípicos en la administración central del Distrito de Medellín, 2023-2025*. Especialización en Analítica de Datos, Corporación Unificada Nacional de Educación Superior (CUN).
 
-Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Versión: v0.2.
+Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Versión: v0.3.
 
 > **Cómo leer las alertas.** Una alerta es una señal estadística que pide revisar el contexto de un contrato. No prueba corrupción, direccionamiento ni incumplimiento, y no señala como responsable a ningún contratista.
 
@@ -12,6 +12,7 @@ Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Ye
 | --- | --- |
 | `notebooks/` | Cuaderno de Python con los bloques 0 a 7: extracción, ETL, caracterización, detección, evaluación y datos para Power BI |
 | `src/experimentos.py` | Ablación, búsqueda con Optuna, PCA, métricas por partición y carga de revisión |
+| `src/evaluacion_aca3.py` | SHAP global y local, pruebas de hipótesis, intervalos de confianza y ablación completa (capítulo 9) |
 | `data/caracteristicas_isolation_forest.csv` | Características de los 2.528 contratos de contratación directa |
 | `data/bases/` | Base integrada de 2.837 contratos y detalle de los 103 registros excluidos del análisis monetario |
 | `data/respaldos/` | Respaldos que necesita el cuaderno |
@@ -19,6 +20,7 @@ Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Ye
 | `models/` | Modelos entrenados y sus parámetros |
 | `results/experiments.csv` | Registro de 80 experimentos |
 | `results/tables/` | `metricas_por_particion.csv` y las demás tablas de comparación |
+| `results/tables_aca3/`, `figures/aca3/` | Tablas y figuras del capítulo 9 |
 | `results/tables_aca2/`, `figures/`, `evidence/` | Tablas, figuras y controles citados en el documento |
 | `powerbi/` | Proyecto del tablero (`.pbip`), bases, relaciones y diccionario de datos |
 | `docs/bitacora_decisiones.md` | Decisiones metodológicas y su efecto |
@@ -30,9 +32,10 @@ Con Python 3.13:
 ```
 pip install -r requirements.txt
 python src/experimentos.py
+python src/evaluacion_aca3.py
 ```
 
-Tarda menos de dos minutos. El script comprueba primero que la versión base sea idéntica a la del documento (127 alertas del modelo retrospectivo, 56, 46 y 65 del temporal, y 190 en la unión con recurrencia) y se detiene si no lo es.
+El primero tarda unos dos minutos y el segundo, unos cuatro. Cada script comprueba primero que la versión base sea idéntica a la del documento (127 alertas del modelo retrospectivo, 56, 46 y 65 del temporal, y 190 en la unión con recurrencia) y se detiene si no lo es. `evaluacion_aca3.py` usa también `results/tables/ablacion.csv`, que genera el primero.
 
 ## Ejecutar el cuaderno
 
@@ -45,6 +48,8 @@ El cuaderno está hecho para Google Colab y lee los archivos desde Google Drive.
 | `powerbi/01_Bases_de_datos/`, `powerbi/02_Modelo_relacional/` y `powerbi/03_Diccionario_de_datos/` | `Entrega_Power_BI/` |
 
 La ejecución completa del 23 de diciembre de 2026 (53 celdas, sin errores, con las versiones de `requirements.txt`) se hizo fuera de Colab, con la conexión a Drive reemplazada por una carpeta local. De los 251 archivos CSV que generó, 246 coincidieron con los de la investigación. Los otros cinco son inventarios de archivos y el registro del respaldo final, que cambian en cada ejecución.
+
+El 26 de diciembre se repitió desde un clon nuevo de la v0.2, en otro equipo: 228 archivos fueron idénticos, 16 tuvieron diferencias de redondeo (menores que 10⁻¹³ en términos relativos o absolutos) y siete son inventarios con rutas, fechas o tamaños.
 
 ## Abrir el tablero
 

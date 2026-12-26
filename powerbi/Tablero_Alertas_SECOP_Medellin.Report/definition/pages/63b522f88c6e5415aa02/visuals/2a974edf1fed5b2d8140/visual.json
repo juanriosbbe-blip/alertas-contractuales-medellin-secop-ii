@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Isolation Forest y recurrencia se aplicaron solo a contratación directa. Con filtro de mínima cuantía o selección abreviada, las alertas aparecen en blanco porque esas modalidades no fueron evaluadas.",
+                    "value": "Isolation Forest se aplicó solo a contratación directa. La recurrencia se buscó en las tres modalidades y sus 45 pares son de contratación directa. Con otra modalidad, las alertas quedan en blanco.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "10pt",
