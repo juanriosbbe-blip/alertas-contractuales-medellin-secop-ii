@@ -2,7 +2,7 @@
 
 Código, datos y resultados del proyecto de grado *Herramienta analítica para la generación de alertas sobre patrones contractuales atípicos en la administración central del Distrito de Medellín, 2023-2025*. Especialización en Analítica de Datos, Corporación Unificada Nacional de Educación Superior (CUN).
 
-Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Director: Andrés Felipe Solís Pino. Versión: v0.4.
+Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Director: Andrés Felipe Solís Pino. Versión: v0.5.
 
 > **Cómo leer las alertas.** Una alerta es una señal estadística que pide revisar el contexto de un contrato. No prueba corrupción, direccionamiento ni incumplimiento, y no señala como responsable a ningún contratista.
 
