@@ -2,7 +2,7 @@
 
 Código, datos y resultados del proyecto de grado *Herramienta analítica para la generación de alertas sobre patrones contractuales atípicos en la administración central del Distrito de Medellín, 2023-2025*. Especialización en Analítica de Datos, Corporación Unificada Nacional de Educación Superior (CUN).
 
-Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Versión: v0.3.
+Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Yecenia Núñez Vergel. Director: Andrés Felipe Solís Pino. Versión: v0.4.
 
 > **Cómo leer las alertas.** Una alerta es una señal estadística que pide revisar el contexto de un contrato. No prueba corrupción, direccionamiento ni incumplimiento, y no señala como responsable a ningún contratista.
 
@@ -22,7 +22,7 @@ Autores: Juan Camilo Ríos Bermúdez, Nubia Margoth Guadir Cumbalaza y Yurley Ye
 | `results/tables/` | `metricas_por_particion.csv` y las demás tablas de comparación |
 | `results/tables_aca3/`, `figures/aca3/` | Tablas y figuras del capítulo 9 |
 | `results/tables_aca2/`, `figures/`, `evidence/` | Tablas, figuras y controles citados en el documento |
-| `powerbi/` | Proyecto del tablero (`.pbip`), bases, relaciones y diccionario de datos |
+| `powerbi/` | Proyecto del tablero (`.pbip`), exportación en PDF, guía de uso, registro de las 26 pruebas funcionales, bases, relaciones y diccionario de datos |
 | `docs/bitacora_decisiones.md` | Decisiones metodológicas y su efecto |
 
 ## Reproducir los experimentos
@@ -49,7 +49,7 @@ El cuaderno está hecho para Google Colab y lee los archivos desde Google Drive.
 
 La ejecución completa del 23 de diciembre de 2026 (53 celdas, sin errores, con las versiones de `requirements.txt`) se hizo fuera de Colab, con la conexión a Drive reemplazada por una carpeta local. De los 251 archivos CSV que generó, 246 coincidieron con los de la investigación. Los otros cinco son inventarios de archivos y el registro del respaldo final, que cambian en cada ejecución.
 
-El 26 de diciembre se repitió desde un clon nuevo de la v0.2, en otro equipo: 228 archivos fueron idénticos, 16 tuvieron diferencias de redondeo (menores que 10⁻¹³ en términos relativos o absolutos) y siete son inventarios con rutas, fechas o tamaños.
+El 26 de diciembre se repitió desde un clon nuevo de la v0.2, en otro equipo: 228 archivos fueron idénticos, 16 tuvieron diferencias de redondeo (menores que 10⁻¹³ en términos relativos o absolutos) y siete son inventarios con rutas, fechas o tamaños. Con los datos de la v0.4, que ya no incluyen las columnas retiradas, el resultado fue el mismo.
 
 ## Abrir el tablero
 
@@ -63,5 +63,7 @@ Los datos provienen de SECOP II - Procesos de Contratación y SECOP II - Contrat
 
 - No se conservaron los archivos brutos de esa extracción. El punto de partida es la base integrada de 2.837 contratos.
 - El cuaderno parte de `data/respaldos/base_proyecto.pkl` y no repite la consulta a SECOP II. Los experimentos no lo necesitan.
-- Las bases y los respaldos incluyen la identificación de los proveedores tal como aparece en la fuente. Se dejaron por fuera, o vacías en los respaldos, cuatro columnas que el análisis no usa: banco, tipo de cuenta, número de cuenta y domicilio del representante legal.
+- Las bases y los respaldos incluyen la identificación de los proveedores tal como aparece en la fuente. Se dejaron por fuera de la base, y vacías en los respaldos, 18 columnas que el análisis no usa: banco, tipo y número de cuenta, y los datos de representantes legales, supervisores, ordenadores del gasto y ordenadores de pago. Por eso `base_general.csv` tiene 111 columnas y no las 129 de la base original.
+- La huella SHA-256 de `evidence/00_04_configuracion_proyecto.json` es la del respaldo original, anterior a ese cambio, y no coincide con la del archivo publicado.
+- Los archivos de `evidence/` conservan el estado del 12 de diciembre de 2026, cuando se cerró el desarrollo en Python. `06_05_pendientes_documentales.csv`, `07_03_evidencias_pendientes.csv` y `07_04_metadatos_proyecto.json` registran el tablero como pendiente porque se implementó después. Su estado actual está en `powerbi/Registro_pruebas_aceptacion_Power_BI.xlsx`.
 - En el diagrama de Venn (numeral 4.9 del cuaderno) se corrigió la ruta de guardado de la figura.
